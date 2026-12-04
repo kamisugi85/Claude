@@ -151,6 +151,9 @@ def rewards(desc, complete=True, fetched=True):
             monthly.append(amts[0])
             lines.append(l)
             continue
+        if amts and re.search(r"換算", l) and re.search(r"[1１]件|あたり|当たり", l):
+            lines.append(l)  # "・1件あたり：150円換算": the total stated elsewhere, divided per item (not another reward)
+            continue
         if PERIODIC_RE.search(l):
             amts = []  # monthly / weekly totals (月収・月○万円) are not the amount of one job
         if not amts:
