@@ -130,6 +130,11 @@ def main():
     ch, _ = A.classify_changes({}, {**rc, "header_reward": {"type": "契約金額（目安）", "min": 10000, "max": None}}, job,
                                "PDFをWordへ転記していただきます。")
     assert any("下回る" in c for c in ch), ch
+    # "50件：3,000円 / 100件：6,000円": one per-item rate at two volumes -> the smallest volume is this job's reward
+    r = SF.rewards("【報酬】\n・50件：3,000円（税込）\n・100件：6,000円（税込）\n")
+    assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 3000 and "60円/件" in r["reward_basis"], r
+    r = SF.rewards("【報酬】\n・50件：3,000円（税込）\n・100件：5,000円（税込）\n")  # volume discount: still ambiguous
+    assert r["reward_status"] == "AMBIGUOUS", r
     # "1件1円で見積もりをお願いします": a unit rate to quote with, not a confirmed reward of 1円
     r = SF.rewards("企業名・電話番号をリストに転記していただきます（数千件〜）。\n【報酬】\n1件1円で見積もりをお願いします。\n")
     assert r["reward_status"] == "QUOTE_REQUIRED" and r["applicable_reward"] is None and "1円/件" in r["reward_basis"], r

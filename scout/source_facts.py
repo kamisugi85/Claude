@@ -114,6 +114,24 @@ def _yen(s):
     return int(s.translate(str.maketrans("０１２３４５６７８９，", "0123456789,")).replace(",", ""))
 
 
+VOLUME_TIER_RE = re.compile(r"([\d,０-９，]+)\s*件\s*[/／:：]?\s*([\d,０-９，]+)\s*円")
+
+
+def _volume_tier_rate(lines):
+    """The per-item rate when every reward line is "N件：X円" at one and the same X/N (2+ volumes), else None."""
+    tiers = []
+    for l in lines:
+        m = VOLUME_TIER_RE.search(l)
+        if not m:
+            return None
+        n, x = _yen(m.group(1)), _yen(m.group(2))
+        if n <= 1:
+            return None
+        tiers.append((n, x))
+    rates = {round(x / n, 2) for n, x in tiers}
+    return rates.pop() if len(tiers) >= 2 and len({n for n, _ in tiers}) >= 2 and len(rates) == 1 else None
+
+
 def rewards(desc, complete=True, fetched=True):
     """initial_reward (what this application is paid: trial / first job) and ongoing_reward (after that),
     from the posting only. Amounts are tax-included JPY (税抜 amounts x1.1). reward_status:
@@ -229,6 +247,12 @@ def rewards(desc, complete=True, fetched=True):
                    reward_basis="有償テスト等の記載はあるが金額の記載なし（今回適用報酬は不明。継続報酬を今回分にしない）")
     elif ongo and len(set(ongo)) == 1 and not re.search(INITIAL_RE, " ".join(lines)):
         res.update(reward_status="CONFIRMED", applicable_reward=ongo[0], reward_basis="単一の報酬（初回・継続の区別なし）")
+    elif ongo and _volume_tier_rate(lines):
+        # "50件/3000円・100件/6000円": one per-item rate quoted at several volumes, not several rewards.
+        # This application is paid the smallest volume's amount; how many items to take is Astra's call
+        rate = _volume_tier_rate(lines)
+        res.update(reward_status="CONFIRMED", applicable_reward=min(ongo), ongoing_reward=min(ongo),
+                   reward_basis=f"件数別の同一単価（{rate:g}円/件）：最小件数の額を今回報酬（受ける件数はAstra判断）")
     elif ongo:
         res.update(reward_status="AMBIGUOUS", applicable_reward=None, reward_basis="報酬の記載が複数あり今回分を確定できない")
     else:
