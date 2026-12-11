@@ -135,6 +135,15 @@ def main():
     assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 3000 and "60円/件" in r["reward_basis"], r
     r = SF.rewards("【報酬】\n・50件：3,000円（税込）\n・100件：5,000円（税込）\n")  # volume discount: still ambiguous
     assert r["reward_status"] == "AMBIGUOUS", r
+    # "初回のお仕事が問題なく完了した場合、10本（4,000円）": the amount after the first job, never this job's reward
+    r = SF.rewards("◆ 契約金額（報酬）\n2,000円\n※初回のお仕事が問題なく完了した場合、10本（4,000円）など本数を増やして継続的にご依頼\n")
+    assert r["initial_reward"] is None and r["applicable_reward"] != 4000, r
+    r = SF.rewards("◆ 契約金額（報酬）\n固定報酬制：\n2,000円\n（税抜・システム利用料込）\n・内訳：ショート動画5本分の文字起こし（1本あたり400円相当）\n"
+                   "※ご応募の際は、契約金額欄に「\n2,000円\n」とご入力ください。\n※初回のお仕事が問題なく完了した場合、10本（4,000円）など本数を増やして継続的にご依頼\n")
+    assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 2000 and "4,000円" in r["reward_source_excerpt"], r
+    # "月額50,000〜100,000円が目安（作業量に応じて決定）": a period total only -> AMBIGUOUS (not "no amount in the text")
+    r = SF.rewards("［報酬］\n月額50,000〜100,000円が目安です。\n実際の報酬は、対応した作業量に応じて決まります。\n")
+    assert r["reward_status"] == "AMBIGUOUS" and r["applicable_reward"] is None and "月額" in r["reward_source_excerpt"], r
     # "1件1円で見積もりをお願いします": a unit rate to quote with, not a confirmed reward of 1円
     r = SF.rewards("企業名・電話番号をリストに転記していただきます（数千件〜）。\n【報酬】\n1件1円で見積もりをお願いします。\n")
     assert r["reward_status"] == "QUOTE_REQUIRED" and r["applicable_reward"] is None and "1円/件" in r["reward_basis"], r

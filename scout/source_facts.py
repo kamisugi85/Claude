@@ -96,6 +96,8 @@ def questions(desc, complete=True, fetched=True):
 
 # ---- reward structure: this application vs. later work -----------------------------------------------
 INITIAL_RE = re.compile(r"テスト|トライアル|初回|お試し|試用|応募時は|最初の|最初は|1本目|１本目|研修")
+# "初回の…が完了した場合／完了後": an amount for the work after the first job (a continuation), not the first job's
+AFTER_INITIAL_RE = re.compile(r"初回[^。]{0,20}(?:完了|終了|納品)[^。]{0,6}(?:場合|後|次第|されましたら)")
 ONGOING_RE = re.compile(r"本契約|本採用|本番|継続|2回目以降|２回目以降|2本目以降|以降|通常|レギュラー|採用後")
 PERIODIC_RE = re.compile(r"/月|／月|月額|月\s*\d|毎月|週\s*\d")
 MONTHLY_FEE_RE = re.compile(r"^[・\s]*(?:報酬[：:\s]*)?月額(?:報酬|固定)?[\s:：]*[\d,０-９，]+\s*円|月額固定")
@@ -142,7 +144,7 @@ def rewards(desc, complete=True, fetched=True):
         return {"reward_status": "FETCH_FAILED", "initial_reward": None, "ongoing_reward": None,
                 "applicable_reward": None, "reward_basis": "募集原文を取得できなかった", "reward_source_excerpt": ""}
     init, ongo, base, lines, trial_no_amount = [], [], [], [], False
-    hourly, entry, unit_quote, monthly, taxes = [], [], [], [], set()
+    hourly, entry, unit_quote, monthly, taxes, periodic, later, later_lines = [], [], [], [], set(), [], [], []
     ctx, tax_ctx, lead, prev_line = None, False, None, ""  # cue / 税抜 of the heading; cue of the line before
     for raw in _lines_of(desc).split("\n"):
         l = raw.strip()
@@ -172,7 +174,16 @@ def rewards(desc, complete=True, fetched=True):
         if amts and re.search(r"換算", l) and re.search(r"[1１]件|あたり|当たり", l):
             lines.append(l)  # "・1件あたり：150円換算": the total stated elsewhere, divided per item (not another reward)
             continue
+        if amts and re.search(r"内訳", l) and re.search(r"相当|あたり|当たり", l):
+            lines.append(l)  # "・内訳：5本分（1本あたり400円相当）": the total stated elsewhere, broken down (not another reward)
+            continue
+        if amts and AFTER_INITIAL_RE.search(l):  # "初回のお仕事が完了した場合、10本（4,000円）": later work, not this job
+            later.append(amts[0])
+            later_lines.append(l)
+            continue
         if PERIODIC_RE.search(l):
+            if amts:  # "月額50,000〜100,000円が目安（作業量に応じて決定）": a period total, not this job's amount
+                periodic.append(l)
             amts = []  # monthly / weekly totals (月収・月○万円) are not the amount of one job
         if not amts:
             if INITIAL_RE.search(l) and re.search(r"報酬あり|有償|報酬が発生", l):
@@ -211,8 +222,8 @@ def rewards(desc, complete=True, fetched=True):
     if not ongo and base:  # amounts without an "ongoing" cue are the regular reward (kept in the excerpt too)
         ongo = base
     res = {"initial_reward": init[0] if len(set(init)) == 1 else None,
-           "ongoing_reward": ongo[0] if len(set(ongo)) == 1 else (min(ongo) if ongo else None),
-           "reward_source_excerpt": " / ".join(lines),
+           "ongoing_reward": ongo[0] if len(set(ongo)) == 1 else (min(ongo) if ongo else (later[0] if later else None)),
+           "reward_source_excerpt": " / ".join(lines + later_lines),
            "reward_tax": "・".join(sorted(taxes)) or None, "hourly_rate": hourly[0] if hourly else None,
            "entry_amount": entry[0] if entry else None}
     quote = bool(QUOTE_RE.search(_lines_of(desc)))
@@ -255,6 +266,10 @@ def rewards(desc, complete=True, fetched=True):
                    reward_basis=f"件数別の同一単価（{rate:g}円/件）：最小件数の額を今回報酬（受ける件数はAstra判断）")
     elif ongo:
         res.update(reward_status="AMBIGUOUS", applicable_reward=None, reward_basis="報酬の記載が複数あり今回分を確定できない")
+    elif periodic and st == "OK":
+        res.update(reward_status="AMBIGUOUS", applicable_reward=None,
+                   reward_basis="月額・週額などの期間の目安額のみ（今回分の作業量・単価の記載なし。今回分は作業量で決まり、採算はAstra判断）",
+                   reward_source_excerpt=" / ".join(periodic))
     else:
         res.update(reward_status="UNKNOWN" if st == "OK" else st, applicable_reward=None,
                    reward_basis="本文に金額の記載なし" if st == "OK" else "募集原文が不完全")
