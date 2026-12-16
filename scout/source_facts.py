@@ -134,6 +134,9 @@ def _volume_tier_rate(lines):
     return rates.pop() if len(tiers) >= 2 and len({n for n, _ in tiers}) >= 2 and len(rates) == 1 else None
 
 
+TOTAL_LINE_RE = re.compile(r"^[・\-\s]*合計(?:報酬|金額)[\s:：]*[\d,０-９，]+\s*円", re.M)
+
+
 def rewards(desc, complete=True, fetched=True):
     """initial_reward (what this application is paid: trial / first job) and ongoing_reward (after that),
     from the posting only. Amounts are tax-included JPY (税抜 amounts x1.1). reward_status:
@@ -145,7 +148,7 @@ def rewards(desc, complete=True, fetched=True):
                 "applicable_reward": None, "reward_basis": "募集原文を取得できなかった", "reward_source_excerpt": ""}
     init, ongo, base, lines, trial_no_amount = [], [], [], [], False
     hourly, entry, unit_quote, monthly, taxes, periodic, later, later_lines = [], [], [], [], set(), [], [], []
-    ctx, tax_ctx, lead, prev_line = None, False, None, ""  # cue / 税抜 of the heading; cue of the line before
+    ctx, tax_ctx, lead, prev_line, example = None, False, None, "", False  # cue / 税抜 of the heading; cue of the line before
     for raw in _lines_of(desc).split("\n"):
         l = raw.strip()
         if not l:
@@ -154,6 +157,11 @@ def rewards(desc, complete=True, fetched=True):
         prev_line = l
         prev_lead, lead = lead, None
         heading = SECTION_RE.match(l) or (SUBHEAD_RE.match(l) and not YEN_RE.search(l))
+        if SECTION_RE.match(l):
+            example = False
+        if re.search(r"報酬例|計算例", l) and not YEN_RE.search(l):
+            example = True  # "＜報酬例＞ ・100件×50円：5,000円": worked examples, not this job's reward
+            continue
         if heading or not YEN_RE.search(l):
             cue = "init" if INITIAL_RE.search(l) else ("ongo" if ONGOING_RE.search(l) else None)
             if heading:
@@ -167,12 +175,18 @@ def rewards(desc, complete=True, fetched=True):
         if re.match(r"[※*＊]?\s*1件(?:あたり|当たり)の?目安", l):  # per-unit reference of a fixed total, not this job's reward
             continue
         amts = [_yen(x) for x in YEN_RE.findall(re.sub(r"文字単価[\s:：]*[\d.,０-９]+\s*円[～〜~]?", "", l)) if _yen(x) > 0]
+        if amts and (example or re.search(r"[\d,０-９]+\s*件\s*[×xX✕]\s*[\d,０-９]+\s*円", l)):
+            lines.append(l)  # a worked example of the per-item rate (2026-12-16 17:00), not another reward
+            continue
         if amts and MONTHLY_FEE_RE.search(l):  # "・月額：10,000円～": the fee of a monthly contract (one month = this job)
             monthly.append(amts[0])
             lines.append(l)
             continue
         if amts and re.search(r"換算", l) and re.search(r"[1１]件|あたり|当たり", l):
             lines.append(l)  # "・1件あたり：150円換算": the total stated elsewhere, divided per item (not another reward)
+            continue
+        if amts and re.match(r"[・\-\s]*[1１]件(?:あたり|当たり)", l) and TOTAL_LINE_RE.search(_lines_of(desc)):
+            lines.append(l)  # "・1件あたり：20円（税抜）" next to "・合計報酬：1,000円（税抜）": the unit of the stated total
             continue
         if amts and re.search(r"内訳", l) and re.search(r"相当|あたり|当たり", l):
             lines.append(l)  # "・内訳：5本分（1本あたり400円相当）": the total stated elsewhere, broken down (not another reward)
@@ -209,7 +223,8 @@ def rewards(desc, complete=True, fetched=True):
         if m_in:  # "200円（入力金額）+ 20円（消費税）": the entered amount is pre-tax
             a, tax_ex = round(_yen(m_in.group(1)) * 1.1), True
         else:
-            a = round(amts[0] * 1.1) if tax_ex and "合計" not in l else amts[0]
+            a = round(amts[0] * 1.1) if tax_ex and ("合計" not in l or (re.search(r"税抜|税別", l) and "税込" not in l)) \
+                else amts[0]
         taxes.add("税抜→税込換算" if tax_ex else ("税込" if re.search(r"税込|消費税込|込み", l) else "税区分の記載なし（記載額のまま）"))
         lines.append(l)
         near = prev_lead or ctx

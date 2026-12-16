@@ -109,6 +109,12 @@ def main():
     assert (r["initial_reward"], r["ongoing_reward"], r["applicable_reward"]) == (330, 4500, 330), r
     r = SF.rewards(PAID_TRIAL)
     assert r["reward_status"] == "AMBIGUOUS" and r["applicable_reward"] is None and r["ongoing_reward"] == 1000, r
+    # 2026-12-16 17:00: a per-item line next to the stated total, and a worked-example block, are not extra rewards
+    UNIT_TOTAL = ("【初回の作業件数・報酬】\n固定報酬制\n・作業件数：50件\n・1件あたり：20円（税抜）\n・合計報酬：1,000円（税抜）\n"
+                  "継続時には、1件30円〜50円への単価見直しをご相談する場合があります。\n＜報酬例＞\n・100件×20円：2,000円\n"
+                  "・500件×50円：25,000円\n※上記は報酬の計算例です。\n【応募について】\n① 簡単な自己紹介\n")
+    r = SF.rewards(UNIT_TOTAL)
+    assert (r["applicable_reward"], r["initial_reward"], r["reward_status"]) == (1100, 1100, "CONFIRMED"), r
     print("source facts: questions VERIFIED / NONE_VERIFIED / SOURCE_INCOMPLETE / FETCH_FAILED; trial 500 vs regular 3,000")
 
     # 2026-10-04 17:00 NO_DRAFT: a budget-bracket header (固定報酬制 10,000〜30,000円) is not this application's
