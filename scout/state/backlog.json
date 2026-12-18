@@ -59,2423 +59,6 @@
   "tied_down": false,
   "role_like": false
  },
- "13643218": {
-  "id": 13643218,
-  "url": "https://crowdworks.jp/public/jobs/13643218",
-  "title": "【初心者OK】 継続で依頼できるAIライターさん募集中｜事績づくりにも◎",
-  "tiers": [
-   "B"
-  ],
-  "entries": [
-   "writing_all"
-  ],
-  "category_id": 37,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T21:58:08+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 100,
-    "num_application_conditions": 117
-   }
-  },
-  "client": {
-   "userId": 7365488,
-   "userDisplayName": "ramchan345",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 1,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "article",
-   "price": 272.0,
-   "chars": 200.0
-  },
-  "ai_policy": "A",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "発注実績<=2",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-05T05:03+09:00",
-  "listing_fp": "0df74a605661",
-  "desc_hash": "d808e693f1e2655897f66c141ffcd1e2",
-  "price_mentions": [
-   272
-  ],
-  "prescore": 26.907,
-  "fit_n": 0,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13612142": {
-  "id": 13612142,
-  "url": "https://crowdworks.jp/public/jobs/13612142",
-  "title": "【1記事2,100円〜2,800円】好きなJリーグチームの魅力を発信しませんか？",
-  "tiers": [
-   "B"
-  ],
-  "entries": [
-   "writing_all"
-  ],
-  "category_id": 37,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T20:31:57+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 4,
-    "project_contract_hope_number": 10,
-    "num_application_conditions": 139
-   }
-  },
-  "client": {
-   "userId": 7289870,
-   "userDisplayName": "riiisan",
-   "isIdentityVerified": false,
-   "averageScore": 4.96862,
-   "jobOfferAchievementCount": 35,
-   "projectFinishedRate": 99,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "article",
-   "price": 2200.0,
-   "chars": 2000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 17,
-  "same_text_count": 1,
-  "first_seen": "2026-11-19T17:02+09:00",
-  "listing_fp": "212dff16e997",
-  "desc_hash": "03260fa82754a0a8c993eff7d70fb11f",
-  "price_mentions": [
-   2100,
-   2800
-  ],
-  "prescore": 9.558,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13642588": {
-  "id": 13642588,
-  "url": "https://crowdworks.jp/public/jobs/13642588",
-  "title": "【未経験OK】SNS投稿文を作成してくれるライターさん募集／AIツール使用OK",
-  "tiers": [
-   "B"
-  ],
-  "entries": [
-   "writing_all"
-  ],
-  "category_id": 41,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T16:02:20+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 141
-   }
-  },
-  "client": {
-   "userId": 7360898,
-   "userDisplayName": "wanderwall",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 2,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "article",
-   "price": 500.0,
-   "chars": 200.0
-  },
-  "ai_policy": "A",
-  "requirements": [],
-  "risk": [
-   "評価0",
-   "発注実績<=2",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "deb05bd2ffc1",
-  "desc_hash": "911b0481eeab7c99937574e6e1c2b4e0",
-  "price_mentions": [
-   500
-  ],
-  "prescore": 13.933,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13642249": {
-  "id": 13642249,
-  "url": "https://crowdworks.jp/public/jobs/13642249",
-  "title": "【✨子育て世代向け✨】子どもとスマホの付き合い方、みんなどうしてる？｜子育て記事ライティング募集",
-  "tiers": [
-   "B"
-  ],
-  "entries": [
-   "writing_all"
-  ],
-  "category_id": 41,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T14:31:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 6,
-    "num_application_conditions": 23
-   }
-  },
-  "client": {
-   "userId": 951755,
-   "userDisplayName": "ara.t",
-   "isIdentityVerified": true,
-   "averageScore": 4.89891,
-   "jobOfferAchievementCount": 14,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "article",
-   "price": 400.0,
-   "chars": 800.0
-  },
-  "ai_policy": "A",
-  "requirements": [
-   "年齢条件",
-   "稼働時間",
-   "必須"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 2,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "ff59a4712ff7",
-  "desc_hash": "37d1a4bde5d8e5bc35bf2adfa7ea9c83",
-  "price_mentions": [
-   364,
-   400
-  ],
-  "prescore": 10.459,
-  "fit_n": 0,
-  "auto_able": false,
-  "tied_down": true,
-  "role_like": true
- },
- "13641718": {
-  "id": 13641718,
-  "url": "https://crowdworks.jp/public/jobs/13641718",
-  "title": "補助金プランナー／伴走型／補助金経験者求む／基本リモート／サポート体制あり",
-  "tiers": [
-   "B",
-   "C"
-  ],
-  "entries": [
-   "kw:事業計画",
-   "writing_all"
-  ],
-  "category_id": 41,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:54+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 1
-   }
-  },
-  "client": {
-   "userId": 5338111,
-   "userDisplayName": "北村 渉",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 196,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 7,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "86c282ff5a6c",
-  "desc_hash": "a2f695c521973aa3d59e05b1ce948351",
-  "price_mentions": [
-   50000,
-   500000
-  ],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13641709": {
-  "id": 13641709,
-  "url": "https://crowdworks.jp/public/jobs/13641709",
-  "title": "補助金事業計画書作成／経験者求む／サポート体制あり／長期契約",
-  "tiers": [
-   "B",
-   "C"
-  ],
-  "entries": [
-   "kw:Excel",
-   "kw:PowerPoint",
-   "kw:パワーポイント",
-   "kw:リサーチ",
-   "kw:事業計画",
-   "kw:市場調査",
-   "kw:財務",
-   "writing_all"
-  ],
-  "category_id": 41,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:54+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 4
-   }
-  },
-  "client": {
-   "userId": 5338111,
-   "userDisplayName": "北村 渉",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 196,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話",
-   "必須"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 7,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "3f4c8f2b7074",
-  "desc_hash": "542164723f50e803e5d135b877f642c9",
-  "price_mentions": [
-   1100,
-   1250,
-   2500,
-   50000
-  ],
-  "prescore": 0.0,
-  "fit_n": 3,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641657": {
-  "id": 13641657,
-  "url": "https://crowdworks.jp/public/jobs/13641657",
-  "title": "【在宅OK/未経験OK】スポーツに本気で打ち込んだ20代の経験を記事にしたいです",
-  "tiers": [
-   "B"
-  ],
-  "entries": [
-   "writing_all"
-  ],
-  "category_id": 37,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T10:35:08+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 1,
-    "num_application_conditions": 21
-   }
-  },
-  "client": {
-   "userId": 6375621,
-   "userDisplayName": "深田歩",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 21,
-   "projectFinishedRate": 20,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "article",
-   "price": 2250.0,
-   "chars": 1500.0
-  },
-  "ai_policy": "A",
-  "requirements": [
-   "年齢条件",
-   "稼働時間"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 3,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "6aee3e511ccc",
-  "desc_hash": "07b23b0d96bab88aac154aac93af597b",
-  "price_mentions": [
-   2250
-  ],
-  "prescore": 7.381,
-  "fit_n": 0,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13643113": {
-  "id": 13643113,
-  "url": "https://crowdworks.jp/public/jobs/13643113",
-  "title": "【300円・退職代行Jobsを使って退職した方限定】利用体験についてのアンケート",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-05T04:08:06+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 3,
-    "num_tasks": 30
-   }
-  },
-  "client": {
-   "userId": 1236983,
-   "userDisplayName": "成田美月",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 16,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "task",
-   "price": 330.0,
-   "minutes": 20
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "報酬表示と本文が不一致の可能性",
-   "外部誘導"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-05T05:03+09:00",
-  "listing_fp": "5ef58a4f4510",
-  "desc_hash": "93fc34b933a3fe4fd4a927087d63bb9d",
-  "price_mentions": [
-   300
-  ],
-  "prescore": 12.193,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13642234": {
-  "id": 13642234,
-  "url": "https://crowdworks.jp/public/jobs/13642234",
-  "title": "ファクタリングサービス「ペイトゥデイ」を利用したことがある方へのアンケート",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T14:25:59+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 20,
-    "num_tasks": 30
-   }
-  },
-  "client": {
-   "userId": 1804969,
-   "userDisplayName": "huh_chi",
-   "isIdentityVerified": true,
-   "averageScore": 4.98158,
-   "jobOfferAchievementCount": 276,
-   "projectFinishedRate": 91,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "task",
-   "price": 11.0,
-   "minutes": 11
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話",
-   "必須"
-  ],
-  "risk": [
-   "報酬表示と本文が不一致の可能性"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "1c18a8023a11",
-  "desc_hash": "59323eeed9a94cc6772ebd86a27cac98",
-  "price_mentions": [
-   10
-  ],
-  "prescore": 0.983,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13640738": {
-  "id": 13640738,
-  "url": "https://crowdworks.jp/public/jobs/13640738",
-  "title": "【利用者限定】JRE CARDのクチコミ・レビューを募集【1件110円】",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T12:02:19+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 4,
-    "num_tasks": 20
-   }
-  },
-  "client": {
-   "userId": 4398780,
-   "userDisplayName": "mybest_fs",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 1294,
-   "projectFinishedRate": 80,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "task",
-   "price": 110.0,
-   "minutes": 18
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 82,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "8ee46a7ca98d",
-  "desc_hash": "6712dc15c303268088ee45967f8bdda3",
-  "price_mentions": [
-   110
-  ],
-  "prescore": 11.405,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13640737": {
-  "id": 13640737,
-  "url": "https://crowdworks.jp/public/jobs/13640737",
-  "title": "【利用者限定】ビューカード ゴールドのクチコミ・レビューを募集【1件110円】",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T12:01:13+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 2,
-    "num_tasks": 20
-   }
-  },
-  "client": {
-   "userId": 4398780,
-   "userDisplayName": "mybest_fs",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 1294,
-   "projectFinishedRate": 80,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "task",
-   "price": 110.0,
-   "minutes": 18
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 82,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "eb6776a73221",
-  "desc_hash": "b36c3345af0615a3107be7497570b570",
-  "price_mentions": [
-   110
-  ],
-  "prescore": 11.405,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13640716": {
-  "id": 13640716,
-  "url": "https://crowdworks.jp/public/jobs/13640716",
-  "title": "【利用者限定】ビューカード スタンダードのクチコミ・レビューを募集【1件110円】",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T12:00:04+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 6,
-    "num_tasks": 20
-   }
-  },
-  "client": {
-   "userId": 4398780,
-   "userDisplayName": "mybest_fs",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 1294,
-   "projectFinishedRate": 80,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "task",
-   "price": 110.0,
-   "minutes": 18
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 82,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "428a38ab0205",
-  "desc_hash": "527ff3f54e46f1f33079d3b0caff062d",
-  "price_mentions": [
-   110
-  ],
-  "prescore": 11.405,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13640706": {
-  "id": 13640706,
-  "url": "https://crowdworks.jp/public/jobs/13640706",
-  "title": "【利用者限定】P-oneカード＜Standard＞のクチコミ・レビューを募集【1件110円】",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:57:49+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 0,
-    "num_tasks": 20
-   }
-  },
-  "client": {
-   "userId": 4398780,
-   "userDisplayName": "mybest_fs",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 1294,
-   "projectFinishedRate": 80,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "task",
-   "price": 110.0,
-   "minutes": 18
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 82,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "ac7bd1d06288",
-  "desc_hash": "a27486fe282d8832d7891f3784d92ae5",
-  "price_mentions": [
-   110
-  ],
-  "prescore": 11.405,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13640691": {
-  "id": 13640691,
-  "url": "https://crowdworks.jp/public/jobs/13640691",
-  "title": "【利用者限定】三菱ＵＦＪカードのクチコミ・レビューを募集【1件110円】",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:57:00+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 19,
-    "num_tasks": 20
-   }
-  },
-  "client": {
-   "userId": 4398780,
-   "userDisplayName": "mybest_fs",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 1294,
-   "projectFinishedRate": 80,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "task",
-   "price": 110.0,
-   "minutes": 18
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 82,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "2e20fcd0261b",
-  "desc_hash": "dd6b10c81e0033d8722d6e027b04c7a7",
-  "price_mentions": [
-   110
-  ],
-  "prescore": 11.405,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13640563": {
-  "id": 13640563,
-  "url": "https://crowdworks.jp/public/jobs/13640563",
-  "title": "【研究調査にご協力ください】知的障害を伴わない発達障害の兄弟姉妹を持つ方の行動と家族関係に関するアンケート",
-  "tiers": [
-   "A"
-  ],
-  "entries": [
-   "task_all"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T09:43:57+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 123,
-    "num_tasks": 150
-   }
-  },
-  "client": {
-   "userId": 6137633,
-   "userDisplayName": "佐藤楓（さとうかえで）",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 3,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "task",
-   "price": 66.0,
-   "minutes": 3
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "年齢条件",
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "報酬表示と本文が不一致の可能性"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "5aaf1f81ba2f",
-  "desc_hash": "03b59e91c4db6df282457f07fef63a5a",
-  "price_mentions": [
-   60
-  ],
-  "prescore": 7.948,
-  "fit_n": 0,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13641704": {
-  "id": 13641704,
-  "url": "https://crowdworks.jp/public/jobs/13641704",
-  "title": "営業マネージャー／EC支援サービス／リモート",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:事業計画",
-   "kw:法人営業"
-  ],
-  "category_id": 141,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:54+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 3
-   }
-  },
-  "client": {
-   "userId": 5338111,
-   "userDisplayName": "北村 渉",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 196,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話",
-   "必須"
-  ],
-  "risk": [
-   "外部誘導"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 7,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "1bd0dac194d1",
-  "desc_hash": "3051ab89d53b2377e45afd6011efbb35",
-  "price_mentions": [],
-  "prescore": 0.0,
-  "fit_n": 2,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
- },
- "13641783": {
-  "id": 13641783,
-  "url": "https://crowdworks.jp/public/jobs/13641783",
-  "title": "【スマホでのお仕事限定】30秒簡単作業！コピペするだけ",
-  "tiers": [
-   "A",
-   "C"
-  ],
-  "entries": [
-   "kw:市場調査",
-   "task_all"
-  ],
-  "category_id": 58,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:13:37+09:00",
-  "entry": {
-   "task_entry": {
-    "num_completed_tasks": 31,
-    "num_tasks": 38
-   }
-  },
-  "client": {
-   "userId": 10624,
-   "userDisplayName": "見積もり",
-   "isIdentityVerified": true,
-   "averageScore": 4.97669,
-   "jobOfferAchievementCount": 10739,
-   "projectFinishedRate": 98,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "task",
-   "price": 8.0,
-   "minutes": 14
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 14,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "1bc42e7242e8",
-  "desc_hash": "3be34ba2e4ffdb2519e695b0d1ba2d2f",
-  "price_mentions": [],
-  "prescore": 1.134,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "12024597": {
-  "id": 12024597,
-  "url": "https://crowdworks.jp/public/jobs/12024597",
-  "title": "【継続依頼あり】個人歓迎｜SEO対策・Web集客支援業務｜柔軟＆継続パートナー募集",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "kw:リサーチ",
-   "kw:市場調査",
-   "kw:競合分析"
-  ],
-  "category_id": 132,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T18:32:08+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 1,
-    "num_application_conditions": 104
-   }
-  },
-  "client": {
-   "userId": 5810115,
-   "userDisplayName": "Grace1",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 35,
-   "projectFinishedRate": 50,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "WordPress",
-   "稼働時間",
-   "面談/通話",
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 8,
-  "same_text_count": 1,
-  "first_seen": "2026-09-26T23:59+09:00",
-  "listing_fp": "8e4b6d216507",
-  "desc_hash": "5514c95eb22fd6b583ef406cdc803558",
-  "price_mentions": [],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13643310": {
-  "id": 13643310,
-  "url": "https://crowdworks.jp/public/jobs/13643310",
-  "title": "【20代歓迎】キャリア支援事業のSNS運用アシスタント募集",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ"
-  ],
-  "category_id": 15,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T23:23:31+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 5,
-    "num_application_conditions": 15
-   }
-  },
-  "client": {
-   "userId": 7055155,
-   "userDisplayName": "*いお*",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 71,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 2200.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 6,
-  "same_text_count": 1,
-  "first_seen": "2026-12-05T05:03+09:00",
-  "listing_fp": "47299e893d9b",
-  "desc_hash": "5de85c98a084121bc558498654f00f5d",
-  "price_mentions": [
-   100,
-   2000
-  ],
-  "prescore": 4.78,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13643170": {
-  "id": 13643170,
-  "url": "https://crowdworks.jp/public/jobs/13643170",
-  "title": "【完全在宅・未経験OK】手順通りにまとめるだけ！Instagramリサーチ＆スプレッドシート入力（1シート1,000円）",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力",
-   "kw:リサーチ"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T21:16:33+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 3,
-    "num_application_conditions": 82
-   }
-  },
-  "client": {
-   "userId": 7365200,
-   "userDisplayName": "AgCNqIjj",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 2,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 10000.0,
-   "max": 30000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "発注実績<=2",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 2,
-  "same_text_count": 1,
-  "first_seen": "2026-12-05T05:03+09:00",
-  "listing_fp": "c38dd5ba099f",
-  "desc_hash": "51d2f593236cfee28126311d6101e5de",
-  "price_mentions": [
-   1000
-  ],
-  "prescore": 23.512,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13643146": {
-  "id": 13643146,
-  "url": "https://crowdworks.jp/public/jobs/13643146",
-  "title": "【20代歓迎】キャリア支援事業のInstagram運用をサポートするお仕事",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ"
-  ],
-  "category_id": 15,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T20:55:31+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 15
-   }
-  },
-  "client": {
-   "userId": 7259426,
-   "userDisplayName": "きくさき",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 10,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 5000.0,
-   "max": 10000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 4,
-  "same_text_count": 2,
-  "first_seen": "2026-12-05T05:03+09:00",
-  "listing_fp": "1c843dbb7f7c",
-  "desc_hash": "3d10c00d6fc33322a5773090c3e03604",
-  "price_mentions": [
-   100,
-   2000
-  ],
-  "prescore": 3.584,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13581165": {
-  "id": 13581165,
-  "url": "https://crowdworks.jp/public/jobs/13581165",
-  "title": "20代活躍中✨【在宅ワーク】SNS・Web情報を集めるリサーチスタッフ募集🌷",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "cat:100:市場調査・マーケットリサーチ",
-   "kw:リサーチ"
-  ],
-  "category_id": 100,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T15:11:17+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 15,
-    "num_application_conditions": 76
-   }
-  },
-  "client": {
-   "userId": 6614654,
-   "userDisplayName": "kinmmsak",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 7,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 13200.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "面談/通話"
-  ],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-11-05T17:02+09:00",
-  "listing_fp": "f707be7a8cd8",
-  "desc_hash": "72e7646cee14d5793e39150ff9028d4a",
-  "price_mentions": [
-   12000
-  ],
-  "prescore": 4.087,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13641726": {
-  "id": 13641726,
-  "url": "https://crowdworks.jp/public/jobs/13641726",
-  "title": "【完全在宅】ネットサーフィンが仕事になる！「これいくら？」を調べる簡単リサーチ＆入力作業",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力",
-   "kw:リサーチ",
-   "kw:資料作成"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:55+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 16
-   }
-  },
-  "client": {
-   "userId": 5338111,
-   "userDisplayName": "北村 渉",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 196,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 8,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "16253cb02ae3",
-  "desc_hash": "037b81b3d2121dd37da556099cafb3a7",
-  "price_mentions": [
-   10
-  ],
-  "prescore": 0.0,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641667": {
-  "id": 13641667,
-  "url": "https://crowdworks.jp/public/jobs/13641667",
-  "title": "＼伸びているアカウントのリサーチ／分析から投稿企画まで幅を広げたいSNS運用メンバー募集",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ"
-  ],
-  "category_id": 18,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 8,
-    "num_application_conditions": 59
-   }
-  },
-  "client": {
-   "userId": 7359380,
-   "userDisplayName": "かまぼっこ",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 2,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 30000.0,
-   "max": 50000.0
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "評価0",
-   "発注実績<=2",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 2,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "bb53b2c12c1a",
-  "desc_hash": "1a21decc184832a6ade39b11650b1bd1",
-  "price_mentions": [],
-  "prescore": 12.224,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13641702": {
-  "id": 13641702,
-  "url": "https://crowdworks.jp/public/jobs/13641702",
-  "title": "SNSマーケター／経験2年以上／在宅ワーク／若手活躍中",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ",
-   "kw:英語"
-  ],
-  "category_id": 135,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 2
-   }
-  },
-  "client": {
-   "userId": 5338111,
-   "userDisplayName": "北村 渉",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 196,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "面談/通話",
-   "必須"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 7,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "24ce55947439",
-  "desc_hash": "41643f4663f56f974def83e2c03f2ca3",
-  "price_mentions": [
-   3000
-  ],
-  "prescore": 0.0,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641634": {
-  "id": 13641634,
-  "url": "https://crowdworks.jp/public/jobs/13641634",
-  "title": "＼投稿文づくりが好きなら歓迎／リサーチからアカウント運用まで関わるSNSメンバー募集",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ"
-  ],
-  "category_id": 18,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T10:25:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 8,
-    "num_application_conditions": 49
-   }
-  },
-  "client": {
-   "userId": 7363123,
-   "userDisplayName": "ぱたがにがち",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 4,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 30000.0,
-   "max": 50000.0
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 4,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "14c43f2491d0",
-  "desc_hash": "1c2246bc724f71e0f6818ea4cfc859f7",
-  "price_mentions": [],
-  "prescore": 16.003,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13642628": {
-  "id": 13642628,
-  "url": "https://crowdworks.jp/public/jobs/13642628",
-  "title": "【完全在宅・継続あり】PDFファイルをPowerPoint化する作業スタッフさん募集！",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint",
-   "kw:パワーポイント",
-   "kw:資料作成"
-  ],
-  "category_id": 202,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T16:23:05+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 30,
-    "num_application_conditions": 93
-   }
-  },
-  "client": {
-   "userId": 7360891,
-   "userDisplayName": "ioishift",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 2,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 500.0
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "評価0",
-   "発注実績<=2",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 2,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "8f44302d309e",
-  "desc_hash": "a2a38d06f7407618dab67d338e08d71e",
-  "price_mentions": [
-   500
-  ],
-  "prescore": 12.739,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641435": {
-  "id": 13641435,
-  "url": "https://crowdworks.jp/public/jobs/13641435",
-  "title": "ライバー事務所　マネージャー部 営業事務募集",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "cat:54:データ検索・データ収集",
-   "kw:Excel",
-   "kw:資料作成"
-  ],
-  "category_id": 54,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T08:41:38+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 1
-   }
-  },
-  "client": {
-   "userId": 6996751,
-   "userDisplayName": "livefactory1",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 27,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 3,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "157116258a1b",
-  "desc_hash": "1a5cd5f66a4998b2a1c4316ef2c8f654",
-  "price_mentions": [],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13613325": {
-  "id": 13613325,
-  "url": "https://crowdworks.jp/public/jobs/13613325",
-  "title": "【継続可】PDFファイルをPowerPoint化する作業者募集",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint",
-   "kw:パワーポイント",
-   "kw:資料作成"
-  ],
-  "category_id": 202,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T08:03:06+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 347
-   }
-  },
-  "client": {
-   "userId": 253234,
-   "userDisplayName": "kapibiz",
-   "isIdentityVerified": false,
-   "averageScore": 4.71846,
-   "jobOfferAchievementCount": 493,
-   "projectFinishedRate": 85,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 7,
-  "same_text_count": 1,
-  "first_seen": "2026-11-20T05:03+09:00",
-  "listing_fp": "f1a5552ce30d",
-  "desc_hash": "32da1fb8c3ed02718e0c4d753d99438d",
-  "price_mentions": [
-   300
-  ],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641444": {
-  "id": 13641444,
-  "url": "https://crowdworks.jp/public/jobs/13641444",
-  "title": "【九州エリア※離島除く】工場設備の現地撮影・簡易調査｜1件ごとの業務委託・スマホ撮影OK・女性・副業歓迎",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:Excel"
-  ],
-  "category_id": 252,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T09:12:21+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 1
-   }
-  },
-  "client": {
-   "userId": 7677,
-   "userDisplayName": "Asmedia",
-   "isIdentityVerified": false,
-   "averageScore": 4.96809,
-   "jobOfferAchievementCount": 116,
-   "projectFinishedRate": 94,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 10000.0,
-   "max": 30000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 2,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "a3fbe033eae4",
-  "desc_hash": "463bbaf7c4e9d46b81fcd51fbd37f633",
-  "price_mentions": [
-   1500,
-   2500,
-   7500,
-   9000,
-   12500,
-   20000,
-   25000,
-   30000
-  ],
-  "prescore": 19.495,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13642072": {
-  "id": 13642072,
-  "url": "https://crowdworks.jp/public/jobs/13642072",
-  "title": "【安定して案件を受けたい方へ】Instagramリール編集のお仕事｜素材支給あり",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint"
-  ],
-  "category_id": 80,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T13:01:58+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 23
-   }
-  },
-  "client": {
-   "userId": 7312179,
-   "userDisplayName": "DirectorMai",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 59,
-   "projectFinishedRate": 79,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 300.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "ポートフォリオ/実績提出"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 9,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "3519d1b48abd",
-  "desc_hash": "38c2adb308e882dc13e02a131a44a40d",
-  "price_mentions": [
-   273,
-   300
-  ],
-  "prescore": 5.539,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13642070": {
-  "id": 13642070,
-  "url": "https://crowdworks.jp/public/jobs/13642070",
-  "title": "【動画編集初心者歓迎】約1分半のInstagramリール動画編集｜実績作りにぴったりのテスト案件",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint"
-  ],
-  "category_id": 89,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T13:01:08+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 7
-   }
-  },
-  "client": {
-   "userId": 7312179,
-   "userDisplayName": "DirectorMai",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 59,
-   "projectFinishedRate": 79,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 300.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "ポートフォリオ/実績提出"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 9,
-  "same_text_count": 3,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "4af7d96fd138",
-  "desc_hash": "62245143f6ba9b666a87dd3e436dac64",
-  "price_mentions": [
-   273,
-   300
-  ],
-  "prescore": 5.539,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13642068": {
-  "id": 13642068,
-  "url": "https://crowdworks.jp/public/jobs/13642068",
-  "title": "1分半のリール動画編集🎥｜初めての実績作りにぴったりのテスト案件",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint"
-  ],
-  "category_id": 89,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T13:00:51+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 8
-   }
-  },
-  "client": {
-   "userId": 7312179,
-   "userDisplayName": "DirectorMai",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 59,
-   "projectFinishedRate": 79,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 300.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "ポートフォリオ/実績提出"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 9,
-  "same_text_count": 3,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "99f749ee8f5f",
-  "desc_hash": "6d0b0305e1f85656e7ab9e742b095de8",
-  "price_mentions": [
-   273,
-   300
-  ],
-  "prescore": 5.539,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641740": {
-  "id": 13641740,
-  "url": "https://crowdworks.jp/public/jobs/13641740",
-  "title": "【未経験歓迎】Canvaでスライド画像を作成｜テンプレート・原稿・マニュアルあり",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint"
-  ],
-  "category_id": 57,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:55+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 6
-   }
-  },
-  "client": {
-   "userId": 7312179,
-   "userDisplayName": "DirectorMai",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 59,
-   "projectFinishedRate": 79,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 300.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "ポートフォリオ/実績提出",
-   "面談/通話"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 9,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "d6a2f154a005",
-  "desc_hash": "7209a60ac912706a30d045965b4c7c0e",
-  "price_mentions": [
-   273,
-   300
-  ],
-  "prescore": 10.691,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641682": {
-  "id": 13641682,
-  "url": "https://crowdworks.jp/public/jobs/13641682",
-  "title": "【初心者歓迎】Canvaで画像作成のお仕事♪ テンプレート・マニュアル完備！",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint"
-  ],
-  "category_id": 57,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T10:40:08+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 31
-   }
-  },
-  "client": {
-   "userId": 7312179,
-   "userDisplayName": "DirectorMai",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 59,
-   "projectFinishedRate": 79,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 300.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "ポートフォリオ/実績提出",
-   "必須"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 9,
-  "same_text_count": 2,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "92b946cb448f",
-  "desc_hash": "a441123acab673c78ed3af75ed127797",
-  "price_mentions": [
-   273,
-   300
-  ],
-  "prescore": 5.539,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641680": {
-  "id": 13641680,
-  "url": "https://crowdworks.jp/public/jobs/13641680",
-  "title": "【初心者歓迎】Canvaで画像作成👩🏻‍💻｜原稿・マニュアルあり、初めての方もOK",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:PowerPoint"
-  ],
-  "category_id": 57,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T10:39:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 6
-   }
-  },
-  "client": {
-   "userId": 7312179,
-   "userDisplayName": "DirectorMai",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 59,
-   "projectFinishedRate": 79,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 300.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "ポートフォリオ/実績提出"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 9,
-  "same_text_count": 2,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "55b164675ca6",
-  "desc_hash": "50f6face359447ce9bb750fdfdec2530",
-  "price_mentions": [
-   273,
-   300
-  ],
-  "prescore": 5.539,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13642467": {
-  "id": 13642467,
-  "url": "https://crowdworks.jp/public/jobs/13642467",
-  "title": "【急募・英語読み必須・EU圏言語読める方優遇】東京都23区内｜領収書の仕分け作業（単発／継続可能性あり）",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:英語"
-  ],
-  "category_id": 252,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T15:16:21+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 1,
-    "num_application_conditions": 3
-   }
-  },
-  "client": {
-   "userId": 6312336,
-   "userDisplayName": "hisyo.24h",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 39,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "hourly",
-   "min_hourly_wage": 1500,
-   "max_hourly_wage": 2000
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "8ffce7212a7a",
-  "desc_hash": "8f9965550f2cca726ba013beea88595c",
-  "price_mentions": [
-   1500,
-   2000
-  ],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641707": {
-  "id": 13641707,
-  "url": "https://crowdworks.jp/public/jobs/13641707",
-  "title": "Amazon・楽天等のEC販売支援／実務3年以上／リーダー候補／リモートで完結",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "kw:競合分析",
-   "kw:英語"
-  ],
-  "category_id": 317,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:54+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 10
-   }
-  },
-  "client": {
-   "userId": 5338111,
-   "userDisplayName": "北村 渉",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 196,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "面談/通話",
-   "必須"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 7,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "9b3f4a8adee5",
-  "desc_hash": "7895ef1f530b4f0b98fd598ef81168cc",
-  "price_mentions": [
-   3000
-  ],
-  "prescore": 0.0,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13643277": {
-  "id": 13643277,
-  "url": "https://crowdworks.jp/public/jobs/13643277",
-  "title": "【在宅/リモート可】EC事務アシスタント募集｜未経験歓迎",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T22:44:45+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 6,
-    "num_application_conditions": 30
-   }
-  },
-  "client": {
-   "userId": 4994929,
-   "userDisplayName": "かっすーまん",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 1,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 100000.0,
-   "max": 150000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "発注実績<=2",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-05T05:03+09:00",
-  "listing_fp": "1fdddef13fd8",
-  "desc_hash": "eb3c0582679c8f9b8b54b7a1b4434521",
-  "price_mentions": [],
-  "prescore": 7.042,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13642296": {
-  "id": 13642296,
-  "url": "https://crowdworks.jp/public/jobs/13642296",
-  "title": "◎PDF文書をWord化【単純作業】",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T14:47:01+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 1,
-    "num_application_conditions": 112
-   }
-  },
-  "client": {
-   "userId": 253234,
-   "userDisplayName": "kapibiz",
-   "isIdentityVerified": false,
-   "averageScore": 4.7177,
-   "jobOfferAchievementCount": 493,
-   "projectFinishedRate": 85,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 12,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "800e028cbe29",
-  "desc_hash": "8e3cd498fa0235f693ad9f5edb36087f",
-  "price_mentions": [
-   300
-  ],
-  "prescore": 0.0,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13641643": {
-  "id": 13641643,
-  "url": "https://crowdworks.jp/public/jobs/13641643",
-  "title": "【未経験歓迎・在宅ワーク】マニュアル完備！チャット対応・データ入力スタッフ募集",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:52+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 8,
-    "num_application_conditions": 25
-   }
-  },
-  "client": {
-   "userId": 5164942,
-   "userDisplayName": "働き方サポート",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 3,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 200000.0,
-   "max": 250000.0
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "評価0"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "b3e5d7ce040f",
-  "desc_hash": "88609c639c7fcb2ef018a14d9d0bf78d",
-  "price_mentions": [
-   50000,
-   350000
-  ],
-  "prescore": 11.212,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13641172": {
-  "id": 13641172,
-  "url": "https://crowdworks.jp/public/jobs/13641172",
-  "title": "【未経験歓迎】人と接するのが好きな方へ！在宅PR・チャット対応スタッフ募集",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T09:09:02+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 5,
-    "num_application_conditions": 19
-   }
-  },
-  "client": {
-   "userId": 7312829,
-   "userDisplayName": "Nova＿Work",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 3,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 200000.0,
-   "max": 250000.0
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "評価0"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "7a9100390a81",
-  "desc_hash": "06e5b5ca8ae9d0ae62cca39389664fde",
-  "price_mentions": [],
-  "prescore": 9.11,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
  "13644326": {
   "id": 13644326,
   "url": "https://crowdworks.jp/public/jobs/13644326",
@@ -3580,7 +1163,7 @@
   "price_mentions": [
    4000
   ],
-  "prescore": 3.608,
+  "prescore": 4.618,
   "fit_n": 3,
   "auto_able": false,
   "tied_down": false,
@@ -3636,7 +1219,7 @@
    100,
    2000
   ],
-  "prescore": 10.28,
+  "prescore": 13.159,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -3691,7 +1274,7 @@
   "price_mentions": [
    200
   ],
-  "prescore": 1.678,
+  "prescore": 2.148,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -3746,7 +1329,7 @@
   "price_mentions": [
    200
   ],
-  "prescore": 3.776,
+  "prescore": 4.834,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -3801,7 +1384,7 @@
   "price_mentions": [
    200
   ],
-  "prescore": 2.689,
+  "prescore": 3.442,
   "fit_n": 1,
   "auto_able": false,
   "tied_down": false,
@@ -3856,7 +1439,7 @@
   "price_mentions": [
    200
   ],
-  "prescore": 5.493,
+  "prescore": 7.031,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -3911,70 +1494,11 @@
   "price_mentions": [
    200
   ],
-  "prescore": 2.972,
+  "prescore": 3.804,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
   "role_like": false
- },
- "13642542": {
-  "id": 13642542,
-  "url": "https://crowdworks.jp/public/jobs/13642542",
-  "title": "【体験談ライター募集！】「副業を始めた本当の理由」を教えてください",
-  "tiers": [
-   "B"
-  ],
-  "entries": [
-   "writing_all"
-  ],
-  "category_id": 37,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-07T10:29:40+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 5,
-    "num_application_conditions": 16
-   }
-  },
-  "client": {
-   "userId": 7286897,
-   "userDisplayName": "石井まどか",
-   "isIdentityVerified": true,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 2,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "article",
-   "price": 300.0,
-   "chars": 500.0
-  },
-  "ai_policy": "B",
-  "requirements": [
-   "稼働時間",
-   "必須"
-  ],
-  "risk": [
-   "発注実績<=2"
-  ],
-  "needs_experience": true,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-07T17:03+09:00",
-  "listing_fp": "ebc0e34a8dd7",
-  "desc_hash": "0bd0fa6e23b23e0141d2299f1b269cd4",
-  "price_mentions": [
-   273,
-   300
-  ],
-  "prescore": 11.74,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": true
  },
  "13645705": {
   "id": 13645705,
@@ -4026,7 +1550,7 @@
    50,
    3000
   ],
-  "prescore": 12.147,
+  "prescore": 15.548,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -4078,7 +1602,7 @@
   "listing_fp": "bca75d1fa8c6",
   "desc_hash": "3be34ba2e4ffdb2519e695b0d1ba2d2f",
   "price_mentions": [],
-  "prescore": 0.834,
+  "prescore": 1.067,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -4251,7 +1775,7 @@
   "price_mentions": [
    500
   ],
-  "prescore": 8.483,
+  "prescore": 10.858,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -4307,7 +1831,7 @@
   "listing_fp": "2a3e4dc7c4c8",
   "desc_hash": "57673d6632cd4b4557eec900f20be321",
   "price_mentions": [],
-  "prescore": 0.517,
+  "prescore": 0.661,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -4367,7 +1891,7 @@
   "price_mentions": [
    50
   ],
-  "prescore": 17.054,
+  "prescore": 21.83,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -4421,7 +1945,7 @@
   "listing_fp": "948ad1aa9955",
   "desc_hash": "cc0624e966629383a78637cc2db6ca9d",
   "price_mentions": [],
-  "prescore": 17.093,
+  "prescore": 21.879,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4475,7 +1999,7 @@
   "listing_fp": "28475f369db7",
   "desc_hash": "48515d6a2cbe4921c901e783eeeb316a",
   "price_mentions": [],
-  "prescore": 23.867,
+  "prescore": 30.55,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4529,7 +2053,7 @@
   "listing_fp": "8e0e54ad5d95",
   "desc_hash": "1641f5e89dd7d841290efc6c4eb9a00e",
   "price_mentions": [],
-  "prescore": 13.566,
+  "prescore": 17.364,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4583,7 +2107,7 @@
   "listing_fp": "2ce1914ab1f0",
   "desc_hash": "4b3e9d2a758cc229e2fbf3e810649efc",
   "price_mentions": [],
-  "prescore": 18.233,
+  "prescore": 23.338,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4637,7 +2161,7 @@
   "listing_fp": "e3637447baf2",
   "desc_hash": "b3f96ae64c3872d8884d546c8b3ff368",
   "price_mentions": [],
-  "prescore": 16.744,
+  "prescore": 21.433,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4691,7 +2215,7 @@
   "listing_fp": "dbf0a1c0ed9f",
   "desc_hash": "e5dcc3bd8aa125f0a504c74bcd6f6d82",
   "price_mentions": [],
-  "prescore": 23.963,
+  "prescore": 30.672,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4745,7 +2269,7 @@
   "listing_fp": "e4b63f52bdb4",
   "desc_hash": "e2276ccac993aad5949471d9d479fd81",
   "price_mentions": [],
-  "prescore": 17.695,
+  "prescore": 22.649,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4799,7 +2323,7 @@
   "listing_fp": "f70ee825b890",
   "desc_hash": "b3f59424c93e7254163dc27611497454",
   "price_mentions": [],
-  "prescore": 16.088,
+  "prescore": 20.592,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4858,7 +2382,7 @@
   "listing_fp": "84c25dc66464",
   "desc_hash": "697b59acda26b1ee4f28d0646d25f54c",
   "price_mentions": [],
-  "prescore": 25.151,
+  "prescore": 32.193,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -4969,7 +2493,7 @@
   "listing_fp": "8eb8d91ecdf2",
   "desc_hash": "96663723ab81e64f5e5b228e717d0003",
   "price_mentions": [],
-  "prescore": 20.145,
+  "prescore": 25.786,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5133,7 +2657,7 @@
   "listing_fp": "6cd65ec54e98",
   "desc_hash": "a4f7617d6237860a1ec09778b8409013",
   "price_mentions": [],
-  "prescore": 16.575,
+  "prescore": 21.216,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5251,127 +2775,7 @@
    1000,
    7000
   ],
-  "prescore": 15.939,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13642896": {
-  "id": 13642896,
-  "url": "https://crowdworks.jp/public/jobs/13642896",
-  "title": "【在宅・継続】海外インフルエンサーのリサーチ＆キャスティング",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ",
-   "kw:英語"
-  ],
-  "category_id": 133,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-07T10:29:44+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 46
-   }
-  },
-  "client": {
-   "userId": 6977931,
-   "userDisplayName": "japan2201",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 7,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 5000.0,
-   "max": 10000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-07T17:03+09:00",
-  "listing_fp": "b73b687ad82a",
-  "desc_hash": "67cb047578ccdb3b8510b79199f9c90a",
-  "price_mentions": [
-   3000,
-   5000
-  ],
-  "prescore": 16.014,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13642604": {
-  "id": 13642604,
-  "url": "https://crowdworks.jp/public/jobs/13642604",
-  "title": "【簡単初心者可能！】投稿中心のお仕事【X運用者募集】",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ"
-  ],
-  "category_id": 303,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-07T10:29:41+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 1,
-    "project_contract_hope_number": 5,
-    "num_application_conditions": 24
-   }
-  },
-  "client": {
-   "userId": 7250723,
-   "userDisplayName": "md.senjin",
-   "isIdentityVerified": false,
-   "averageScore": 5.0,
-   "jobOfferAchievementCount": 7,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 10000.0,
-   "max": 30000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "ポートフォリオ/実績提出",
-   "稼働時間",
-   "面談/通話",
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-07T17:03+09:00",
-  "listing_fp": "6ce57cc16200",
-  "desc_hash": "9ccdaf2124d5e6a1e585bfd464cb428d",
-  "price_mentions": [
-   5000
-  ],
-  "prescore": 24.812,
+  "prescore": 20.402,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5425,7 +2829,7 @@
   "listing_fp": "8b6504e85cdf",
   "desc_hash": "61d1beae67c517174df24c7b6bbfbd59",
   "price_mentions": [],
-  "prescore": 10.778,
+  "prescore": 13.796,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5480,7 +2884,7 @@
   "listing_fp": "92150785d5a2",
   "desc_hash": "f40ff97a4d942de4f2fb7fac489183d3",
   "price_mentions": [],
-  "prescore": 10.845,
+  "prescore": 13.882,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5534,7 +2938,7 @@
   "listing_fp": "94085f4b9fd0",
   "desc_hash": "f92eb5ec673dba7769d5990dc3263c57",
   "price_mentions": [],
-  "prescore": 14.022,
+  "prescore": 17.948,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5588,7 +2992,7 @@
   "listing_fp": "94085f4b9fd0",
   "desc_hash": "f92eb5ec673dba7769d5990dc3263c57",
   "price_mentions": [],
-  "prescore": 19.718,
+  "prescore": 25.239,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5652,65 +3056,6 @@
   "tied_down": false,
   "role_like": false
  },
- "13642861": {
-  "id": 13642861,
-  "url": "https://crowdworks.jp/public/jobs/13642861",
-  "title": "【営業経験者大歓迎★｜副業OK 】オンラインで完結！zoomセールス業務大募集｜想定時給5000円〜｜平日夜・土日祝大歓迎◎",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:資料作成"
-  ],
-  "category_id": 172,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-07T10:29:44+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 1,
-    "num_application_conditions": 5
-   }
-  },
-  "client": {
-   "userId": 6627919,
-   "userDisplayName": "req_0x.",
-   "isIdentityVerified": true,
-   "averageScore": 4.92174,
-   "jobOfferAchievementCount": 127,
-   "projectFinishedRate": 96,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 50000.0,
-   "max": 100000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "面談/通話"
-  ],
-  "risk": [
-   "外部誘導"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-07T17:03+09:00",
-  "listing_fp": "b6e07e89f0b4",
-  "desc_hash": "e945322e3e276f8ad6496d5d20f28af1",
-  "price_mentions": [
-   2250,
-   5000
-  ],
-  "prescore": 8.384,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": true,
-  "role_like": true
- },
  "13648036": {
   "id": 13648036,
   "url": "https://crowdworks.jp/public/jobs/13648036",
@@ -5762,7 +3107,7 @@
   "price_mentions": [
    1000
   ],
-  "prescore": 8.426,
+  "prescore": 10.785,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -5819,7 +3164,7 @@
   "price_mentions": [
    3000
   ],
-  "prescore": 25.162,
+  "prescore": 32.207,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -6005,7 +3350,7 @@
    1500,
    3000
   ],
-  "prescore": 3.445,
+  "prescore": 4.41,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -6061,7 +3406,7 @@
    800,
    1200
   ],
-  "prescore": 23.203,
+  "prescore": 29.7,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -6118,7 +3463,7 @@
   "listing_fp": "e45823436f05",
   "desc_hash": "74429581fa3095e528bb681a35ec464a",
   "price_mentions": [],
-  "prescore": 0.781,
+  "prescore": 1.0,
   "fit_n": 2,
   "auto_able": false,
   "tied_down": false,
@@ -6643,59 +3988,6 @@
   "tied_down": false,
   "role_like": true
  },
- "13643100": {
-  "id": 13643100,
-  "url": "https://crowdworks.jp/public/jobs/13643100",
-  "title": "【在宅・スキマ時間OK・スキル不要】Instagramで指定ジャンルの人を探し、URLを貼るだけの簡単作業",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力",
-   "kw:英語"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-07T10:29:46+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 10,
-    "num_application_conditions": 98
-   }
-  },
-  "client": {
-   "userId": 3796316,
-   "userDisplayName": "株式会社NOGIC",
-   "isIdentityVerified": true,
-   "averageScore": 4.82906,
-   "jobOfferAchievementCount": 242,
-   "projectFinishedRate": 96,
-   "isCertifiedEmployer": true,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 3300.0
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-07T17:03+09:00",
-  "listing_fp": "7075fbd7c11a",
-  "desc_hash": "dcad5da011919f3166eae700b401bf13",
-  "price_mentions": [],
-  "prescore": 23.654,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
  "12499589": {
   "id": 12499589,
   "url": "https://crowdworks.jp/public/jobs/12499589",
@@ -6747,7 +4039,7 @@
   "price_mentions": [
    2000
   ],
-  "prescore": 5.862,
+  "prescore": 7.503,
   "fit_n": 1,
   "auto_able": false,
   "tied_down": false,
@@ -6800,7 +4092,7 @@
   "listing_fp": "8203cba4054b",
   "desc_hash": "c0b2738baea98fcf2c51aaf46f64809d",
   "price_mentions": [],
-  "prescore": 22.88,
+  "prescore": 29.286,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -7036,63 +4328,6 @@
   "tied_down": false,
   "role_like": true
  },
- "13643155": {
-  "id": 13643155,
-  "url": "https://crowdworks.jp/public/jobs/13643155",
-  "title": "【在宅/リモート可】バックオフィス事務スタッフ募集｜未経験歓迎",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-07T10:43:12+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 6,
-    "num_application_conditions": 41
-   }
-  },
-  "client": {
-   "userId": 6927187,
-   "userDisplayName": "ruusho",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 6,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 100000.0,
-   "max": 150000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-07T17:03+09:00",
-  "listing_fp": "904eaa48c39b",
-  "desc_hash": "eecd69765d380b678f437e1518fe68f8",
-  "price_mentions": [],
-  "prescore": 5.198,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
  "13646575": {
   "id": 13646575,
   "url": "https://crowdworks.jp/public/jobs/13646575",
@@ -7143,7 +4378,7 @@
   "price_mentions": [
    100
   ],
-  "prescore": 22.207,
+  "prescore": 28.425,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -8106,7 +5341,7 @@
    1000,
    7000
   ],
-  "prescore": 10.546,
+  "prescore": 13.499,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -8736,7 +5971,7 @@
    50000,
    350000
   ],
-  "prescore": 14.234,
+  "prescore": 18.22,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -9180,7 +6415,7 @@
   "listing_fp": "20ffcfb6606f",
   "desc_hash": "452b01cb1fc243d985cbf2aac21e0cc6",
   "price_mentions": [],
-  "prescore": 0.597,
+  "prescore": 0.747,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -9232,7 +6467,7 @@
   "listing_fp": "acb49b01cc36",
   "desc_hash": "9e6cfdab65d4d592c987ddca4b3bab54",
   "price_mentions": [],
-  "prescore": 0.597,
+  "prescore": 0.747,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -9284,7 +6519,7 @@
   "listing_fp": "72223d206ad3",
   "desc_hash": "1387bf6f4e60cd65aba1d2cc33940811",
   "price_mentions": [],
-  "prescore": 0.597,
+  "prescore": 0.747,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -10413,7 +7648,7 @@
   "price_mentions": [
    0
   ],
-  "prescore": 13.983,
+  "prescore": 17.478,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -10860,7 +8095,7 @@
   "price_mentions": [
    300
   ],
-  "prescore": 8.431,
+  "prescore": 10.539,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -10916,7 +8151,7 @@
    100,
    2000
   ],
-  "prescore": 9.998,
+  "prescore": 12.497,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -11082,7 +8317,7 @@
   "listing_fp": "4bc6db6cfc34",
   "desc_hash": "4f7d86e6840447b71ec6a68444d89211",
   "price_mentions": [],
-  "prescore": 7.988,
+  "prescore": 9.984,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11138,7 +8373,7 @@
   "listing_fp": "7c3959c12350",
   "desc_hash": "316c773f8373e0577608785b3ac3c0f6",
   "price_mentions": [],
-  "prescore": 4.452,
+  "prescore": 5.565,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11422,7 +8657,7 @@
    273,
    300
   ],
-  "prescore": 3.462,
+  "prescore": 4.327,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11479,7 +8714,7 @@
    273,
    300
   ],
-  "prescore": 3.462,
+  "prescore": 4.327,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11535,7 +8770,7 @@
    273,
    300
   ],
-  "prescore": 3.462,
+  "prescore": 4.327,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11591,7 +8826,7 @@
    273,
    300
   ],
-  "prescore": 3.462,
+  "prescore": 4.327,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11647,7 +8882,7 @@
    273,
    300
   ],
-  "prescore": 3.462,
+  "prescore": 4.327,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11703,7 +8938,7 @@
    273,
    300
   ],
-  "prescore": 3.462,
+  "prescore": 4.327,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -11993,7 +9228,7 @@
   "price_mentions": [
    100
   ],
-  "prescore": 1.04,
+  "prescore": 1.3,
   "fit_n": 1,
   "auto_able": false,
   "tied_down": false,
@@ -12049,7 +9284,7 @@
   "price_mentions": [
    100
   ],
-  "prescore": 3.45,
+  "prescore": 4.312,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -12106,7 +9341,7 @@
    50000,
    350000
   ],
-  "prescore": 8.319,
+  "prescore": 10.399,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -12782,66 +10017,6 @@
   "tied_down": false,
   "role_like": false
  },
- "13655219": {
-  "id": 13655219,
-  "url": "https://crowdworks.jp/public/jobs/13655219",
-  "title": "ダイエット記事のWebライター募集🥗✨【完全在宅・20代×初心者歓迎】",
-  "tiers": [
-   "B",
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ",
-   "writing_all"
-  ],
-  "category_id": 37,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-11T07:39:42+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 10,
-    "num_application_conditions": 64
-   }
-  },
-  "client": {
-   "userId": 6722829,
-   "userDisplayName": "サウスライトFit",
-   "isIdentityVerified": false,
-   "averageScore": 4.96154,
-   "jobOfferAchievementCount": 250,
-   "projectFinishedRate": 100,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "article",
-   "price": 1500.0,
-   "chars": 1500.0
-  },
-  "ai_policy": "A",
-  "requirements": [
-   "Webライター経験"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 4,
-  "same_text_count": 2,
-  "first_seen": "2026-12-11T17:02+09:00",
-  "listing_fp": "9c419ebaec0a",
-  "desc_hash": "c6bb0b6bdfb31143e7509b2fb4e6d223",
-  "price_mentions": [
-   500,
-   1500
-  ],
-  "prescore": 17.379,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
  "13656910": {
   "id": 13656910,
   "url": "https://crowdworks.jp/public/jobs/13656910",
@@ -13297,64 +10472,6 @@
   "price_mentions": [],
   "prescore": 0.292,
   "fit_n": 1,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
- "13657157": {
-  "id": 13657157,
-  "url": "https://crowdworks.jp/public/jobs/13657157",
-  "title": "✅英会話教室　紹介チラシ投稿依頼です！✅",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ"
-  ],
-  "category_id": 32,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-12T00:52:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 3,
-    "num_application_conditions": 15
-   }
-  },
-  "client": {
-   "userId": 6857064,
-   "userDisplayName": "Green.ＬＩＳＡ",
-   "isIdentityVerified": true,
-   "averageScore": 4.9551,
-   "jobOfferAchievementCount": 15,
-   "projectFinishedRate": 95,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 3300.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "必須"
-  ],
-  "risk": [],
-  "needs_experience": false,
-  "client_open_jobs": 2,
-  "same_text_count": 1,
-  "first_seen": "2026-12-12T05:03+09:00",
-  "listing_fp": "b2ec54817e73",
-  "desc_hash": "0607dd11d8fb1152101e8ee63c9c71e7",
-  "price_mentions": [
-   300,
-   980,
-   12345
-  ],
-  "prescore": 12.653,
-  "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
   "role_like": false
@@ -14322,64 +11439,6 @@
   "tied_down": false,
   "role_like": true
  },
- "13655751": {
-  "id": 13655751,
-  "url": "https://crowdworks.jp/public/jobs/13655751",
-  "title": "完全在宅！SNS投稿や資料を見やすい一覧に｜簡単データ入力🖥️",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力",
-   "kw:転記"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-11T12:33:55+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 5,
-    "num_application_conditions": 31
-   }
-  },
-  "client": {
-   "userId": 7302220,
-   "userDisplayName": "haruworks_cw",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 11,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 50000.0,
-   "max": 100000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話"
-  ],
-  "risk": [
-   "評価0"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 3,
-  "same_text_count": 1,
-  "first_seen": "2026-12-11T17:02+09:00",
-  "listing_fp": "bbd24ecd32fa",
-  "desc_hash": "34030297b9c8c1d6bdb9a5519505ba3e",
-  "price_mentions": [
-   100000
-  ],
-  "prescore": 6.214,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
  "13654946": {
   "id": 13654946,
   "url": "https://crowdworks.jp/public/jobs/13654946",
@@ -14433,7 +11492,7 @@
   "price_mentions": [
    100000
   ],
-  "prescore": 8.796,
+  "prescore": 10.996,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -14601,7 +11660,7 @@
   "listing_fp": "dcbf0f181be0",
   "desc_hash": "731820c7b92e6eec8409fdfb0bb4318c",
   "price_mentions": [],
-  "prescore": 7.762,
+  "prescore": 9.935,
   "fit_n": 0,
   "auto_able": false,
   "tied_down": false,
@@ -15109,7 +12168,7 @@
    5000,
    10000
   ],
-  "prescore": 0.006,
+  "prescore": 0.008,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -15455,63 +12514,6 @@
   "auto_able": true,
   "tied_down": false,
   "role_like": false
- },
- "13641590": {
-  "id": 13641590,
-  "url": "https://crowdworks.jp/public/jobs/13641590",
-  "title": "関西圏にお住まいの方対象⭐️在宅でできる簡単作業！",
-  "tiers": [
-   "C",
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力",
-   "kw:Excel",
-   "kw:リサーチ"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-04T11:19:51+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 10,
-    "num_application_conditions": 4
-   }
-  },
-  "client": {
-   "userId": 6138704,
-   "userDisplayName": "kank_yf",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 41,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 5,
-  "same_text_count": 1,
-  "first_seen": "2026-12-04T17:02+09:00",
-  "listing_fp": "89633699269c",
-  "desc_hash": "a289fa21ba5ce015993011357e1fb0c3",
-  "price_mentions": [],
-  "prescore": 0.0,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
  },
  "12241648": {
   "id": 12241648,
@@ -17089,59 +14091,6 @@
   "tied_down": true,
   "role_like": true
  },
- "13656705": {
-  "id": 13656705,
-  "url": "https://crowdworks.jp/public/jobs/13656705",
-  "title": "【税理士・公認会計士・弁護士の方】税理士法人立ち上げの参画メンバー募集",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:決算"
-  ],
-  "category_id": 363,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-14T11:02:49+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 1,
-    "num_application_conditions": 1
-   }
-  },
-  "client": {
-   "userId": 4932429,
-   "userDisplayName": "Third Door",
-   "isIdentityVerified": false,
-   "averageScore": 4.81981,
-   "jobOfferAchievementCount": 85,
-   "projectFinishedRate": 74,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 2,
-  "same_text_count": 1,
-  "first_seen": "2026-12-14T17:02+09:00",
-  "listing_fp": "3000e083f6f5",
-  "desc_hash": "7c9ec82e62aca9b0e40cf4c7ff8ad206",
-  "price_mentions": [],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": true
- },
  "13662536": {
   "id": 13662536,
   "url": "https://crowdworks.jp/public/jobs/13662536",
@@ -17368,7 +14317,7 @@
   "price_mentions": [
    250
   ],
-  "prescore": 6.558,
+  "prescore": 8.394,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -17777,7 +14726,7 @@
   "price_mentions": [
    30000
   ],
-  "prescore": 10.353,
+  "prescore": 13.251,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -17950,63 +14899,6 @@
   "auto_able": true,
   "tied_down": false,
   "role_like": false
- },
- "13649350": {
-  "id": 13649350,
-  "url": "https://crowdworks.jp/public/jobs/13649350",
-  "title": "【マニュアル完備・未経験歓迎】SNS用ショート動画の編集・制作サポート！在宅でスキルアップできるお仕事",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ"
-  ],
-  "category_id": 80,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-14T13:33:24+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 10,
-    "num_application_conditions": 13
-   }
-  },
-  "client": {
-   "userId": 7341289,
-   "userDisplayName": "Hiroka20",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 7,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 10000.0,
-   "max": 30000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-14T17:02+09:00",
-  "listing_fp": "af4534a8cea7",
-  "desc_hash": "ee0f05d56ab5772d5b1d32c688e68117",
-  "price_mentions": [
-   500
-  ],
-  "prescore": 43.422,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
  },
  "13657963": {
   "id": 13657963,
@@ -18558,7 +15450,7 @@
   "price_mentions": [
    10000
   ],
-  "prescore": 7.84,
+  "prescore": 10.035,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -18733,7 +15625,7 @@
   "price_mentions": [
    3000
   ],
-  "prescore": 16.149,
+  "prescore": 20.671,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -18972,65 +15864,6 @@
   "auto_able": true,
   "tied_down": false,
   "role_like": false
- },
- "13656582": {
-  "id": 13656582,
-  "url": "https://crowdworks.jp/public/jobs/13656582",
-  "title": "【フルリモート FS】時給2,000円〜／法人向け営業支援・採用支援サービスの商談・フィールドセールス(FS)",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:法人営業"
-  ],
-  "category_id": 172,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-14T11:02:47+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 3,
-    "num_application_conditions": 2
-   }
-  },
-  "client": {
-   "userId": 7128716,
-   "userDisplayName": "yamanaka11",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 12,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "hourly",
-   "min_hourly_wage": 2000,
-   "max_hourly_wage": 3000
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-14T17:02+09:00",
-  "listing_fp": "284a5fb202d6",
-  "desc_hash": "b69288f688fefb52b73265f5845ec705",
-  "price_mentions": [
-   2200
-  ],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": true
  },
  "13654705": {
   "id": 13654705,
@@ -19591,7 +16424,7 @@
   "price_mentions": [
    100000
   ],
-  "prescore": 43.153,
+  "prescore": 55.236,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -19803,7 +16636,7 @@
   "listing_fp": "6966014126ec",
   "desc_hash": "97c3d047aba143fe275fb86549621dba",
   "price_mentions": [],
-  "prescore": 19.216,
+  "prescore": 24.597,
   "fit_n": 1,
   "auto_able": true,
   "tied_down": false,
@@ -20324,122 +17157,6 @@
   "tied_down": false,
   "role_like": true
  },
- "13657040": {
-  "id": 13657040,
-  "url": "https://crowdworks.jp/public/jobs/13657040",
-  "title": "《PCでのデータ入力・情報整理》売上や経費などの数値を管理シートへ！",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力",
-   "kw:転記"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-14T11:17:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 5,
-    "num_application_conditions": 16
-   }
-  },
-  "client": {
-   "userId": 7373193,
-   "userDisplayName": "spring-33",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 3,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 50000.0,
-   "max": 100000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話"
-  ],
-  "risk": [
-   "評価0"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 3,
-  "same_text_count": 3,
-  "first_seen": "2026-12-14T17:02+09:00",
-  "listing_fp": "46f0197e60c9",
-  "desc_hash": "60e61b921539561f48bf3e0402143dfe",
-  "price_mentions": [
-   100000
-  ],
-  "prescore": 38.99,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13657025": {
-  "id": 13657025,
-  "url": "https://crowdworks.jp/public/jobs/13657025",
-  "title": "【在宅OK】フルリモートOK！未経験から始める事務サポート／将来的な独立も応援",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力",
-   "kw:データ整理",
-   "kw:転記"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-14T11:17:53+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 5,
-    "num_application_conditions": 9
-   }
-  },
-  "client": {
-   "userId": 7375230,
-   "userDisplayName": "日本在宅ワーク推進協会",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 3,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 150000.0,
-   "max": 200000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "必須"
-  ],
-  "risk": [
-   "評価0",
-   "外部誘導"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 3,
-  "same_text_count": 1,
-  "first_seen": "2026-12-14T17:02+09:00",
-  "listing_fp": "4fd77c53c218",
-  "desc_hash": "5ec9a5feb75dae98a6c0ca97ffcd5fa3",
-  "price_mentions": [],
-  "prescore": 19.943,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
  "13656885": {
   "id": 13656885,
   "url": "https://crowdworks.jp/public/jobs/13656885",
@@ -20492,65 +17209,6 @@
   "desc_hash": "53af64ec0092c742d5aad3ad4cd2f158",
   "price_mentions": [],
   "prescore": 11.37,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": true
- },
- "13656876": {
-  "id": 13656876,
-  "url": "https://crowdworks.jp/public/jobs/13656876",
-  "title": "【完全在宅・主婦(夫)さん歓迎】隙間時間OK！YouTube動画の文字起こし・データ入力スタッフ募集｜未経験OK",
-  "tiers": [
-   "D"
-  ],
-  "entries": [
-   "cat:52:データ入力"
-  ],
-  "category_id": 52,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-14T11:02:51+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 30,
-    "num_application_conditions": 106
-   }
-  },
-  "client": {
-   "userId": 7368586,
-   "userDisplayName": "saeko 08",
-   "isIdentityVerified": false,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 1,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": 0.0,
-   "max": 5000.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間"
-  ],
-  "risk": [
-   "評価0",
-   "発注実績<=2",
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-14T17:02+09:00",
-  "listing_fp": "d43554abd9ba",
-  "desc_hash": "1e21b11305547f407c63826fe861e43e",
-  "price_mentions": [
-   1000
-  ],
-  "prescore": 5.498,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -21709,7 +18367,7 @@
   "price_mentions": [
    1000
   ],
-  "prescore": 5.927,
+  "prescore": 7.586,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -22171,63 +18829,6 @@
   "tied_down": false,
   "role_like": false
  },
- "13661651": {
-  "id": 13661651,
-  "url": "https://crowdworks.jp/public/jobs/13661651",
-  "title": "【英語ネイティブ/ビジネスレベル歓迎】欧米インフルエンサーのスカウト〜来店調整まで｜飲食店インバウンドPRの運営パートナー募集",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:リサーチ",
-   "kw:英語"
-  ],
-  "category_id": 148,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-15T10:33:01+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 1,
-    "num_application_conditions": 1
-   }
-  },
-  "client": {
-   "userId": 6009328,
-   "userDisplayName": "Trusvia",
-   "isIdentityVerified": false,
-   "averageScore": 4.952,
-   "jobOfferAchievementCount": 19,
-   "projectFinishedRate": 96,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "hourly",
-   "min_hourly_wage": 1000,
-   "max_hourly_wage": 1500
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "必須"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 1,
-  "same_text_count": 1,
-  "first_seen": "2026-12-15T17:04+09:00",
-  "listing_fp": "0d245fd97ab2",
-  "desc_hash": "5b30418d15986c8e018b70cbe13dd6eb",
-  "price_mentions": [],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": true
- },
  "13661512": {
   "id": 13661512,
   "url": "https://crowdworks.jp/public/jobs/13661512",
@@ -22459,68 +19060,6 @@
   "auto_able": false,
   "tied_down": false,
   "role_like": true
- },
- "13662942": {
-  "id": 13662942,
-  "url": "https://crowdworks.jp/public/jobs/13662942",
-  "title": "【完全在宅・データ確認作業・月2000円】問い合わせフォーム営業のデータ確認作業を行って頂ける方を募集いたします",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:法人営業"
-  ],
-  "category_id": 252,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-15T11:34:40+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 2,
-    "num_application_conditions": 0
-   }
-  },
-  "client": {
-   "userId": 6185563,
-   "userDisplayName": "osmsws",
-   "isIdentityVerified": false,
-   "averageScore": 4.9275,
-   "jobOfferAchievementCount": 326,
-   "projectFinishedRate": 86,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": true
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": null
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "稼働時間",
-   "面談/通話"
-  ],
-  "risk": [
-   "本人確認未"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 3,
-  "same_text_count": 1,
-  "first_seen": "2026-12-15T17:04+09:00",
-  "listing_fp": "117b162af0d2",
-  "desc_hash": "89bdab974d25aab1213ea5d383abb54a",
-  "price_mentions": [
-   10,
-   15,
-   450,
-   2000,
-   2400
-  ],
-  "prescore": 0.0,
-  "fit_n": 1,
-  "auto_able": false,
-  "tied_down": false,
-  "role_like": false
  },
  "13662753": {
   "id": 13662753,
@@ -22872,7 +19411,7 @@
   "listing_fp": "932797d1eafa",
   "desc_hash": "6ef9bdcaace88a61f614e826bd367f63",
   "price_mentions": [],
-  "prescore": 9.484,
+  "prescore": 12.139,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -23940,7 +20479,7 @@
   "price_mentions": [
    2000
   ],
-  "prescore": 14.329,
+  "prescore": 18.341,
   "fit_n": 1,
   "auto_able": false,
   "tied_down": false,
@@ -25208,7 +21747,7 @@
   "price_mentions": [
    20000
   ],
-  "prescore": 5.077,
+  "prescore": 6.498,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -25956,63 +22495,6 @@
   "tied_down": false,
   "role_like": true
  },
- "13665168": {
-  "id": 13665168,
-  "url": "https://crowdworks.jp/public/jobs/13665168",
-  "title": "確定申告のお困りごと　アンケート＆ヒアリング　約25分",
-  "tiers": [
-   "C"
-  ],
-  "entries": [
-   "kw:Excel"
-  ],
-  "category_id": 108,
-  "expired_on": "2026-12-18",
-  "released_at": "2026-12-16T09:11:43+09:00",
-  "entry": {
-   "project_entry": {
-    "num_contracts": 0,
-    "project_contract_hope_number": 20,
-    "num_application_conditions": 1
-   }
-  },
-  "client": {
-   "userId": 7365545,
-   "userDisplayName": "goodtimes02",
-   "isIdentityVerified": true,
-   "averageScore": 0.0,
-   "jobOfferAchievementCount": 183,
-   "projectFinishedRate": 0,
-   "isCertifiedEmployer": false,
-   "isEmployerRuleCheckSucceeded": false
-  },
-  "pay": {
-   "type": "fixed",
-   "min": null,
-   "max": 1100.0
-  },
-  "ai_policy": "C",
-  "requirements": [
-   "面談/通話"
-  ],
-  "risk": [
-   "評価0"
-  ],
-  "needs_experience": false,
-  "client_open_jobs": 4,
-  "same_text_count": 2,
-  "first_seen": "2026-12-16T17:02+09:00",
-  "listing_fp": "306a86e310f5",
-  "desc_hash": "17429f77dc7d6848a1c865914ac59e30",
-  "price_mentions": [
-   1000
-  ],
-  "prescore": 11.766,
-  "fit_n": 0,
-  "auto_able": true,
-  "tied_down": false,
-  "role_like": false
- },
  "13665602": {
   "id": 13665602,
   "url": "https://crowdworks.jp/public/jobs/13665602",
@@ -26512,7 +22994,7 @@
   "price_mentions": [
    100
   ],
-  "prescore": 3.74,
+  "prescore": 4.787,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -26797,7 +23279,7 @@
    500,
    2400
   ],
-  "prescore": 8.128,
+  "prescore": 10.161,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -27253,7 +23735,7 @@
   "price_mentions": [
    10000
   ],
-  "prescore": 7.72,
+  "prescore": 9.65,
   "fit_n": 0,
   "auto_able": true,
   "tied_down": false,
@@ -28457,5 +24939,1434 @@
   "auto_able": true,
   "tied_down": false,
   "role_like": false
+ },
+ "13609070": {
+  "id": 13609070,
+  "url": "https://crowdworks.jp/public/jobs/13609070",
+  "title": "副業に関する意見をお聞かせください！！",
+  "tiers": [
+   "B"
+  ],
+  "entries": [
+   "writing_all"
+  ],
+  "category_id": 56,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T23:55:54+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 3,
+    "project_contract_hope_number": 10,
+    "num_application_conditions": 130
+   }
+  },
+  "client": {
+   "userId": 7318800,
+   "userDisplayName": "gameraki",
+   "isIdentityVerified": true,
+   "averageScore": 5.0,
+   "jobOfferAchievementCount": 1,
+   "projectFinishedRate": 100,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "article",
+   "price": 400.0,
+   "chars": 100.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "年齢条件",
+   "必須"
+  ],
+  "risk": [
+   "発注実績<=2"
+  ],
+  "needs_experience": true,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-11-18T17:02+09:00",
+  "listing_fp": "a84781b0f9ec",
+  "desc_hash": "a3622a4a42519e5a80b60c98f163eb93",
+  "price_mentions": [
+   1000
+  ],
+  "prescore": 2.77,
+  "fit_n": 1,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13670930": {
+  "id": 13670930,
+  "url": "https://crowdworks.jp/public/jobs/13670930",
+  "title": "あなたが「お金をかけてよかった！」と思うことを教えてください！記事ライター募集【実体験】",
+  "tiers": [
+   "B"
+  ],
+  "entries": [
+   "writing_all"
+  ],
+  "category_id": 37,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T23:40:35+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 1,
+    "num_application_conditions": 19
+   }
+  },
+  "client": {
+   "userId": 7323892,
+   "userDisplayName": "maru235",
+   "isIdentityVerified": false,
+   "averageScore": 5.0,
+   "jobOfferAchievementCount": 6,
+   "projectFinishedRate": 100,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "article",
+   "price": 1500.0,
+   "chars": 1000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "年齢条件",
+   "稼働時間"
+  ],
+  "risk": [
+   "本人確認未"
+  ],
+  "needs_experience": true,
+  "client_open_jobs": 2,
+  "same_text_count": 1,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "9d7e01218002",
+  "desc_hash": "e1a4e9f1d3a349b803d91d3ed6940c3e",
+  "price_mentions": [
+   1500
+  ],
+  "prescore": 3.136,
+  "fit_n": 1,
+  "auto_able": false,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13670784": {
+  "id": 13670784,
+  "url": "https://crowdworks.jp/public/jobs/13670784",
+  "title": "【副業はじめたばかり◎•AI利用可】おすすめなブランドに関するWebライター募集✨",
+  "tiers": [
+   "B"
+  ],
+  "entries": [
+   "writing_all"
+  ],
+  "category_id": 41,
+  "expired_on": "2026-12-23",
+  "released_at": "2026-12-18T21:43:32+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 5,
+    "num_application_conditions": 65
+   }
+  },
+  "client": {
+   "userId": 7311567,
+   "userDisplayName": "佐10 ゆい",
+   "isIdentityVerified": false,
+   "averageScore": 5.0,
+   "jobOfferAchievementCount": 13,
+   "projectFinishedRate": 100,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "article",
+   "price": 3000.0,
+   "chars": 2000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "Webライター経験"
+  ],
+  "risk": [
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 2,
+  "same_text_count": 1,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "a74c98c617f5",
+  "desc_hash": "ac4e6e7b899b375c860c52dafe88fce9",
+  "price_mentions": [
+   100,
+   3000
+  ],
+  "prescore": 7.92,
+  "fit_n": 1,
+  "auto_able": false,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13670700": {
+  "id": 13670700,
+  "url": "https://crowdworks.jp/public/jobs/13670700",
+  "title": "未経験OK◎｜暮らしを楽しむアイデアが好きな方へ！記事ライター募集🌱｜20代歓迎",
+  "tiers": [
+   "B"
+  ],
+  "entries": [
+   "writing_all"
+  ],
+  "category_id": 36,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T20:16:40+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 5,
+    "num_application_conditions": 62
+   }
+  },
+  "client": {
+   "userId": 7293689,
+   "userDisplayName": "ふぅ｜ライフスタイル",
+   "isIdentityVerified": false,
+   "averageScore": 4.99863,
+   "jobOfferAchievementCount": 50,
+   "projectFinishedRate": 99,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "article",
+   "price": 2000.0,
+   "chars": 1500.0
+  },
+  "ai_policy": "A",
+  "requirements": [],
+  "risk": [
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 2,
+  "same_text_count": 1,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "2c78ac2c5506",
+  "desc_hash": "b5f98827fa0bc669eb59c7cfea8cb715",
+  "price_mentions": [
+   100,
+   2000
+  ],
+  "prescore": 6.848,
+  "fit_n": 0,
+  "auto_able": false,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13669514": {
+  "id": 13669514,
+  "url": "https://crowdworks.jp/public/jobs/13669514",
+  "title": "【不動産投資の実務経験者・宅建士／FP】Web記事の簡易監修（顔写真・実名掲載必要／継続）",
+  "tiers": [
+   "B",
+   "C"
+  ],
+  "entries": [
+   "kw:FP",
+   "kw:不動産投資",
+   "kw:金融",
+   "writing_all"
+  ],
+  "category_id": 41,
+  "expired_on": "2026-12-20",
+  "released_at": "2026-12-18T09:30:36+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 2,
+    "num_application_conditions": 4
+   }
+  },
+  "client": {
+   "userId": 960589,
+   "userDisplayName": "株式会社草世木",
+   "isIdentityVerified": true,
+   "averageScore": 0.0,
+   "jobOfferAchievementCount": 10,
+   "projectFinishedRate": 0,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "article",
+   "price": 1200.0,
+   "chars": 10000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "資格",
+   "必須"
+  ],
+  "risk": [
+   "評価0"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "8a0d4110aa72",
+  "desc_hash": "8a7a0ec2e398f0135a86010f1791653f",
+  "price_mentions": [
+   1200,
+   1500,
+   1800
+  ],
+  "prescore": 8.416,
+  "fit_n": 3,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13669643": {
+  "id": 13669643,
+  "url": "https://crowdworks.jp/public/jobs/13669643",
+  "title": "★【ラクラク回答】★首が座ってない我が子を「揺らす」義母！？『ピンポーン』義父が現れて一喝した【スカッと】エピソードを大募集！",
+  "tiers": [
+   "A"
+  ],
+  "entries": [
+   "task_all"
+  ],
+  "category_id": 58,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T19:33:59+09:00",
+  "entry": {
+   "task_entry": {
+    "num_completed_tasks": 8,
+    "num_tasks": 10
+   }
+  },
+  "client": {
+   "userId": 4027775,
+   "userDisplayName": "consulting_2cde",
+   "isIdentityVerified": true,
+   "averageScore": 4.99768,
+   "jobOfferAchievementCount": 4620,
+   "projectFinishedRate": 100,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "task",
+   "price": 33.0,
+   "minutes": 11
+  },
+  "ai_policy": "A",
+  "requirements": [
+   "必須"
+  ],
+  "risk": [
+   "報酬表示と本文が不一致の可能性"
+  ],
+  "needs_experience": true,
+  "client_open_jobs": 7,
+  "same_text_count": 1,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "553a1a85a4e5",
+  "desc_hash": "4e8bb40ba5b7d72377690129063edc9c",
+  "price_mentions": [
+   30
+  ],
+  "prescore": 3.849,
+  "fit_n": 1,
+  "auto_able": false,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13668841": {
+  "id": 13668841,
+  "url": "https://crowdworks.jp/public/jobs/13668841",
+  "title": "金融系サイトのSEO・LLMO／AIO診断と改善優先順位のアドバイス",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:金融"
+  ],
+  "category_id": 352,
+  "expired_on": "2026-12-24",
+  "released_at": "2026-12-18T09:42:40+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 1,
+    "num_application_conditions": 22
+   }
+  },
+  "client": {
+   "userId": 1769007,
+   "userDisplayName": "wpmember",
+   "isIdentityVerified": false,
+   "averageScore": 4.97217,
+   "jobOfferAchievementCount": 282,
+   "projectFinishedRate": 96,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": null
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "WordPress",
+   "面談/通話",
+   "必須"
+  ],
+  "risk": [
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "21b3b0fd745c",
+  "desc_hash": "5beae848cf999385b07b969a83e91932",
+  "price_mentions": [],
+  "prescore": 0.0,
+  "fit_n": 1,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13670478": {
+  "id": 13670478,
+  "url": "https://crowdworks.jp/public/jobs/13670478",
+  "title": "【簡単】コピペで簡単 パソコン作業358",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:市場調査"
+  ],
+  "category_id": 58,
+  "expired_on": "2026-12-19",
+  "released_at": "2026-12-18T18:01:24+09:00",
+  "entry": {
+   "task_entry": {
+    "num_completed_tasks": 103,
+    "num_tasks": 120
+   }
+  },
+  "client": {
+   "userId": 5020383,
+   "userDisplayName": "K405",
+   "isIdentityVerified": false,
+   "averageScore": 0.0,
+   "jobOfferAchievementCount": 459,
+   "projectFinishedRate": 0,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "task",
+   "price": 7.0,
+   "minutes": 2
+  },
+  "ai_policy": "C",
+  "requirements": [],
+  "risk": [
+   "評価0",
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 2,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "ccfbeb991805",
+  "desc_hash": "616047e0256f3d798f798879d2e30efb",
+  "price_mentions": [],
+  "prescore": 2.778,
+  "fit_n": 1,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13670753": {
+  "id": 13670753,
+  "url": "https://crowdworks.jp/public/jobs/13670753",
+  "title": "【旅行好き歓迎✨】ホテル・サウナ予約＆旅行事業のオンライン秘書募集！｜手順書あり・完全在宅OK",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:Excel",
+   "kw:リサーチ"
+  ],
+  "category_id": 150,
+  "expired_on": "2026-12-28",
+  "released_at": "2026-12-18T21:06:25+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 3,
+    "num_application_conditions": 26
+   }
+  },
+  "client": {
+   "userId": 6407899,
+   "userDisplayName": "siratama13",
+   "isIdentityVerified": false,
+   "averageScore": 5.0,
+   "jobOfferAchievementCount": 43,
+   "projectFinishedRate": 92,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 30000.0,
+   "max": 50000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "面談/通話"
+  ],
+  "risk": [
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "b3a7e2dea68e",
+  "desc_hash": "e6a2008e9feb595db639df048f7f9832",
+  "price_mentions": [
+   10000,
+   50000
+  ],
+  "prescore": 8.682,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
+ },
+ "13670724": {
+  "id": 13670724,
+  "url": "https://crowdworks.jp/public/jobs/13670724",
+  "title": "人材系のSEOリサーチ",
+  "tiers": [
+   "C",
+   "E"
+  ],
+  "entries": [
+   "cat:368:AI営業・マーケティング支援",
+   "kw:リサーチ"
+  ],
+  "category_id": 368,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T20:41:07+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 1,
+    "num_application_conditions": 69
+   }
+  },
+  "client": {
+   "userId": 3161486,
+   "userDisplayName": "yami1212",
+   "isIdentityVerified": false,
+   "averageScore": 4.833,
+   "jobOfferAchievementCount": 434,
+   "projectFinishedRate": 91,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": 5500.0
+  },
+  "ai_policy": "C",
+  "requirements": [],
+  "risk": [
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 5,
+  "same_text_count": 1,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "53b23269ff99",
+  "desc_hash": "da6c1550fc83644fe9114c98a634ab07",
+  "price_mentions": [],
+  "prescore": 6.849,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13670174": {
+  "id": 13670174,
+  "url": "https://crowdworks.jp/public/jobs/13670174",
+  "title": "【未経験歓迎】SNS運用サポートのお仕事｜マニュアルあり",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:リサーチ"
+  ],
+  "category_id": 303,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T15:24:55+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 3,
+    "num_application_conditions": 19
+   }
+  },
+  "client": {
+   "userId": 4381303,
+   "userDisplayName": "yuka410",
+   "isIdentityVerified": true,
+   "averageScore": 0.0,
+   "jobOfferAchievementCount": 21,
+   "projectFinishedRate": 0,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 5000.0,
+   "max": 10000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "必須"
+  ],
+  "risk": [
+   "評価0"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "ddee3a2de3ce",
+  "desc_hash": "f2d98ab74cd84233e3a451edbc72df26",
+  "price_mentions": [
+   300
+  ],
+  "prescore": 7.84,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13665919": {
+  "id": 13665919,
+  "url": "https://crowdworks.jp/public/jobs/13665919",
+  "title": "【完全在宅×オンライン事務】経理事務担当｜副業・Wワーク可・子育て中・介護中の方も活躍中！（1日1-2時間程度/月固定報酬）",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:リサーチ"
+  ],
+  "category_id": 252,
+  "expired_on": "2026-12-25",
+  "released_at": "2026-12-18T15:24:43+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 1,
+    "num_application_conditions": 9
+   }
+  },
+  "client": {
+   "userId": 1571508,
+   "userDisplayName": "OneStopSupport",
+   "isIdentityVerified": true,
+   "averageScore": 4.97216,
+   "jobOfferAchievementCount": 1982,
+   "projectFinishedRate": 97,
+   "isCertifiedEmployer": true,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 10000.0,
+   "max": 30000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "稼働時間",
+   "面談/通話",
+   "必須"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "c9afbd9b35cc",
+  "desc_hash": "6408a984eca3313af8ce6d16ef4c0acb",
+  "price_mentions": [
+   5000,
+   20000,
+   22000,
+   30000
+  ],
+  "prescore": 6.542,
+  "fit_n": 1,
+  "auto_able": true,
+  "tied_down": true,
+  "role_like": true
+ },
+ "13669827": {
+  "id": 13669827,
+  "url": "https://crowdworks.jp/public/jobs/13669827",
+  "title": "【在宅｜未経験歓迎！】AIを活用した動画編集・SNS運用をお手伝いいただける方を探しています",
+  "tiers": [
+   "C",
+   "D"
+  ],
+  "entries": [
+   "kw:データ整理",
+   "kw:リサーチ"
+  ],
+  "category_id": 80,
+  "expired_on": "2026-12-20",
+  "released_at": "2026-12-18T15:19:04+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 3,
+    "num_application_conditions": 29
+   }
+  },
+  "client": {
+   "userId": 7121806,
+   "userDisplayName": "mina_SNS運用",
+   "isIdentityVerified": false,
+   "averageScore": 0.0,
+   "jobOfferAchievementCount": 78,
+   "projectFinishedRate": 0,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 50000.0,
+   "max": 100000.0
+  },
+  "ai_policy": "B",
+  "requirements": [
+   "稼働時間"
+  ],
+  "risk": [
+   "評価0",
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 2,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "34be4fc79e9e",
+  "desc_hash": "4eff35c10ea312dc3558a9dcd7a78242",
+  "price_mentions": [],
+  "prescore": 4.404,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
+ },
+ "13669972": {
+  "id": 13669972,
+  "url": "https://crowdworks.jp/public/jobs/13669972",
+  "title": "【月収50万円可能】オンラインスクール運営事務×動画編集スタッフ募集【フルリモート】",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:資料作成"
+  ],
+  "category_id": 80,
+  "expired_on": "2026-12-24",
+  "released_at": "2026-12-18T15:24:48+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 1,
+    "num_application_conditions": 9
+   }
+  },
+  "client": {
+   "userId": 5320003,
+   "userDisplayName": "南さくら",
+   "isIdentityVerified": true,
+   "averageScore": 5.0,
+   "jobOfferAchievementCount": 38,
+   "projectFinishedRate": 78,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 150000.0,
+   "max": 200000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "ポートフォリオ/実績提出",
+   "稼働時間",
+   "必須"
+  ],
+  "risk": [
+   "外部誘導"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 2,
+  "same_text_count": 2,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "c9b8af6e68bf",
+  "desc_hash": "09d722bb2fd054520f35d8d8fd459d67",
+  "price_mentions": [
+   10000
+  ],
+  "prescore": 10.323,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
+ },
+ "13669448": {
+  "id": 13669448,
+  "url": "https://crowdworks.jp/public/jobs/13669448",
+  "title": "【動画編集初心者歓迎】約1分半のInstagramリール動画編集｜実績作りにぴったりのテスト案件",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:PowerPoint"
+  ],
+  "category_id": 89,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T08:45:29+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 20,
+    "num_application_conditions": 8
+   }
+  },
+  "client": {
+   "userId": 7312179,
+   "userDisplayName": "DirectorMai",
+   "isIdentityVerified": true,
+   "averageScore": 4.804,
+   "jobOfferAchievementCount": 81,
+   "projectFinishedRate": 78,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": 300.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "ポートフォリオ/実績提出"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 10,
+  "same_text_count": 3,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "539f4af16e74",
+  "desc_hash": "62245143f6ba9b666a87dd3e436dac64",
+  "price_mentions": [
+   273,
+   300
+  ],
+  "prescore": 3.581,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13669446": {
+  "id": 13669446,
+  "url": "https://crowdworks.jp/public/jobs/13669446",
+  "title": "【安定して案件を受けたい方へ】Instagramリール編集のお仕事｜素材支給あり",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:PowerPoint"
+  ],
+  "category_id": 80,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T08:45:02+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 20,
+    "num_application_conditions": 5
+   }
+  },
+  "client": {
+   "userId": 7312179,
+   "userDisplayName": "DirectorMai",
+   "isIdentityVerified": true,
+   "averageScore": 4.804,
+   "jobOfferAchievementCount": 81,
+   "projectFinishedRate": 78,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": 300.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "ポートフォリオ/実績提出"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 10,
+  "same_text_count": 6,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "985012d394c7",
+  "desc_hash": "38c2adb308e882dc13e02a131a44a40d",
+  "price_mentions": [
+   273,
+   300
+  ],
+  "prescore": 3.581,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13669444": {
+  "id": 13669444,
+  "url": "https://crowdworks.jp/public/jobs/13669444",
+  "title": "1分半のリール動画編集🎥｜初めての実績作りにぴったりのテスト案件",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:PowerPoint"
+  ],
+  "category_id": 89,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T08:44:18+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 20,
+    "num_application_conditions": 5
+   }
+  },
+  "client": {
+   "userId": 7312179,
+   "userDisplayName": "DirectorMai",
+   "isIdentityVerified": true,
+   "averageScore": 4.804,
+   "jobOfferAchievementCount": 81,
+   "projectFinishedRate": 78,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": 300.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "ポートフォリオ/実績提出"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 10,
+  "same_text_count": 4,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "e03ddfcab29e",
+  "desc_hash": "6d0b0305e1f85656e7ab9e742b095de8",
+  "price_mentions": [
+   273,
+   300
+  ],
+  "prescore": 3.581,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13669442": {
+  "id": 13669442,
+  "url": "https://crowdworks.jp/public/jobs/13669442",
+  "title": "【初心者歓迎】Canvaで画像作成👩🏻‍💻｜原稿・マニュアルあり、初めての方もOK",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:PowerPoint"
+  ],
+  "category_id": 57,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T08:43:35+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 20,
+    "num_application_conditions": 4
+   }
+  },
+  "client": {
+   "userId": 7312179,
+   "userDisplayName": "DirectorMai",
+   "isIdentityVerified": true,
+   "averageScore": 4.804,
+   "jobOfferAchievementCount": 81,
+   "projectFinishedRate": 78,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": 300.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "ポートフォリオ/実績提出"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 10,
+  "same_text_count": 3,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "ca5e6fc5c3c7",
+  "desc_hash": "50f6face359447ce9bb750fdfdec2530",
+  "price_mentions": [
+   273,
+   300
+  ],
+  "prescore": 3.581,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13669441": {
+  "id": 13669441,
+  "url": "https://crowdworks.jp/public/jobs/13669441",
+  "title": "【初心者歓迎】Canvaで画像作成のお仕事♪ テンプレート・マニュアル完備！",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:PowerPoint"
+  ],
+  "category_id": 57,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T08:43:06+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 20,
+    "num_application_conditions": 9
+   }
+  },
+  "client": {
+   "userId": 7312179,
+   "userDisplayName": "DirectorMai",
+   "isIdentityVerified": true,
+   "averageScore": 4.804,
+   "jobOfferAchievementCount": 81,
+   "projectFinishedRate": 78,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": 300.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "ポートフォリオ/実績提出",
+   "必須"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 10,
+  "same_text_count": 3,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "18e5f45daf00",
+  "desc_hash": "a441123acab673c78ed3af75ed127797",
+  "price_mentions": [
+   273,
+   300
+  ],
+  "prescore": 3.581,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13669437": {
+  "id": 13669437,
+  "url": "https://crowdworks.jp/public/jobs/13669437",
+  "title": "Canvaで画像作成｜原稿・マニュアルあり、初めての方もOK！！",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:PowerPoint"
+  ],
+  "category_id": 57,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T08:41:22+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 20,
+    "num_application_conditions": 11
+   }
+  },
+  "client": {
+   "userId": 7312179,
+   "userDisplayName": "DirectorMai",
+   "isIdentityVerified": true,
+   "averageScore": 4.804,
+   "jobOfferAchievementCount": 81,
+   "projectFinishedRate": 78,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": null,
+   "max": 300.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "ポートフォリオ/実績提出"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 10,
+  "same_text_count": 2,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "3fecbe2a376e",
+  "desc_hash": "a3efa6b07ece9f3ef74e1181e00e925a",
+  "price_mentions": [
+   273,
+   300
+  ],
+  "prescore": 3.581,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": false
+ },
+ "13670754": {
+  "id": 13670754,
+  "url": "https://crowdworks.jp/public/jobs/13670754",
+  "title": "【時給1,800円】広告・LP・動画台本などの英語チェック・添削スタッフ募集",
+  "tiers": [
+   "C"
+  ],
+  "entries": [
+   "kw:英語"
+  ],
+  "category_id": 39,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T21:06:54+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 1,
+    "num_application_conditions": 10
+   }
+  },
+  "client": {
+   "userId": 6999791,
+   "userDisplayName": "essence_inc",
+   "isIdentityVerified": false,
+   "averageScore": 4.9119,
+   "jobOfferAchievementCount": 104,
+   "projectFinishedRate": 96,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "hourly",
+   "min_hourly_wage": 1500,
+   "max_hourly_wage": 2000
+  },
+  "ai_policy": "A",
+  "requirements": [
+   "稼働時間",
+   "必須"
+  ],
+  "risk": [
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-19T05:14+09:00",
+  "listing_fp": "1729866d7077",
+  "desc_hash": "f17670af22ebd31830fbff816bb1e5d0",
+  "price_mentions": [
+   1800
+  ],
+  "prescore": 0.0,
+  "fit_n": 1,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
+ },
+ "13669759": {
+  "id": 13669759,
+  "url": "https://crowdworks.jp/public/jobs/13669759",
+  "title": "【在宅/リモート可】PC入力・事務サポート募集｜未経験OK",
+  "tiers": [
+   "D"
+  ],
+  "entries": [
+   "cat:52:データ入力"
+  ],
+  "category_id": 52,
+  "expired_on": "2027-01-01",
+  "released_at": "2026-12-18T15:19:02+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 6,
+    "num_application_conditions": 21
+   }
+  },
+  "client": {
+   "userId": 1457166,
+   "userDisplayName": "Haya.a",
+   "isIdentityVerified": true,
+   "averageScore": 0.0,
+   "jobOfferAchievementCount": 2,
+   "projectFinishedRate": 0,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 100000.0,
+   "max": 150000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "稼働時間",
+   "必須"
+  ],
+  "risk": [
+   "評価0",
+   "発注実績<=2"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "17c0285395a8",
+  "desc_hash": "d7dfeb6cc5192fae1d9d8bb26d9a3ff8",
+  "price_mentions": [],
+  "prescore": 6.202,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
+ },
+ "13669213": {
+  "id": 13669213,
+  "url": "https://crowdworks.jp/public/jobs/13669213",
+  "title": "【数値の桁まで丁寧に確認できる方へ】データ入力と集計【在宅】",
+  "tiers": [
+   "D"
+  ],
+  "entries": [
+   "cat:52:データ入力",
+   "kw:転記"
+  ],
+  "category_id": 52,
+  "expired_on": "2026-12-25",
+  "released_at": "2026-12-18T09:53:02+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 5,
+    "num_application_conditions": 41
+   }
+  },
+  "client": {
+   "userId": 6080074,
+   "userDisplayName": "ayana_shufu",
+   "isIdentityVerified": true,
+   "averageScore": 0.0,
+   "jobOfferAchievementCount": 1,
+   "projectFinishedRate": 0,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 30000.0,
+   "max": 50000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "面談/通話"
+  ],
+  "risk": [
+   "評価0",
+   "発注実績<=2"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "e215ce3ac49e",
+  "desc_hash": "bdcf32d709c98b91f2a5881009dda180",
+  "price_mentions": [
+   50000
+  ],
+  "prescore": 8.953,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
+ },
+ "13668531": {
+  "id": 13668531,
+  "url": "https://crowdworks.jp/public/jobs/13668531",
+  "title": "【完全在宅・未経験歓迎】PR業務に関わる事務・チャット対応｜スキマ時間活用・副業OK",
+  "tiers": [
+   "D"
+  ],
+  "entries": [
+   "cat:52:データ入力"
+  ],
+  "category_id": 52,
+  "expired_on": "2026-12-29",
+  "released_at": "2026-12-18T09:42:31+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 5,
+    "num_application_conditions": 16
+   }
+  },
+  "client": {
+   "userId": 4740480,
+   "userDisplayName": "moffy@面談担当",
+   "isIdentityVerified": true,
+   "averageScore": 4.89899,
+   "jobOfferAchievementCount": 17,
+   "projectFinishedRate": 99,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": true
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 200000.0,
+   "max": 250000.0
+  },
+  "ai_policy": "C",
+  "requirements": [
+   "稼働時間"
+  ],
+  "risk": [],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "1eeebb6352e1",
+  "desc_hash": "61519fa4fb6c93d00a4e452c25b353cf",
+  "price_mentions": [],
+  "prescore": 9.569,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
+ },
+ "13668464": {
+  "id": 13668464,
+  "url": "https://crowdworks.jp/public/jobs/13668464",
+  "title": "（完全在宅）メール対応・データ入力をお願い致します",
+  "tiers": [
+   "D"
+  ],
+  "entries": [
+   "cat:103:データ分類・カテゴリ分け",
+   "kw:データ整理",
+   "kw:転記"
+  ],
+  "category_id": 103,
+  "expired_on": "2026-12-26",
+  "released_at": "2026-12-18T09:42:29+09:00",
+  "entry": {
+   "project_entry": {
+    "num_contracts": 0,
+    "project_contract_hope_number": 7,
+    "num_application_conditions": 57
+   }
+  },
+  "client": {
+   "userId": 7370272,
+   "userDisplayName": "ggduc",
+   "isIdentityVerified": false,
+   "averageScore": 0.0,
+   "jobOfferAchievementCount": 2,
+   "projectFinishedRate": 0,
+   "isCertifiedEmployer": false,
+   "isEmployerRuleCheckSucceeded": false
+  },
+  "pay": {
+   "type": "fixed",
+   "min": 5000.0,
+   "max": 10000.0
+  },
+  "ai_policy": "C",
+  "requirements": [],
+  "risk": [
+   "評価0",
+   "発注実績<=2",
+   "本人確認未"
+  ],
+  "needs_experience": false,
+  "client_open_jobs": 1,
+  "same_text_count": 1,
+  "first_seen": "2026-12-18T17:06+09:00",
+  "listing_fp": "52166a03d6f2",
+  "desc_hash": "88597dec3c6bd2cd260ba53c547e68f2",
+  "price_mentions": [],
+  "prescore": 8.674,
+  "fit_n": 0,
+  "auto_able": true,
+  "tied_down": false,
+  "role_like": true
  }
 }
