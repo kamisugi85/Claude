@@ -164,6 +164,9 @@ def main():
     r = SF.rewards("▼報酬\n・月額：10,000円～\n・成果報酬：成約すればお支払い（利益額の30％以上も可能）\n※月額報酬については、固定でお支払いします。\n")
     assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 10000 and "成果報酬" in r["reward_basis"], r
     assert SF.rewards("月140時間稼働の場合、月収30万円前後も可能です。")["applicable_reward"] is None
+    # the page's "記事単価 2,500円" footer repeating the body's "2,500円（税込）" is the same reward (2026-12-19 17:00)
+    r = SF.rewards("■報酬\n1記事1,500文字／2,500円（税込）\n※税抜金額を入力する画面の場合は「2,273円」をご入力ください。\n記事単価\n      2,500円")
+    assert (r["reward_status"], r["applicable_reward"]) == ("CONFIRMED", 2500), r
     print("reward re-check: header bracket vs source-backed 15,000円 -> note; quote unit rate 1円/件 -> QUOTE_REQUIRED, "
           "quoted at the posting's rate (Astra decides, the user is not asked)")
 

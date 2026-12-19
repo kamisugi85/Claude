@@ -178,6 +178,10 @@ def rewards(desc, complete=True, fetched=True):
         if amts and (example or re.search(r"[\d,０-９]+\s*件\s*[×xX✕]\s*[\d,０-９]+\s*円", l)):
             lines.append(l)  # a worked example of the per-item rate (2026-12-16 17:00), not another reward
             continue
+        if amts and listing_price and re.search(r"[\d,０-９，]+\s*円\s*[（(]\s*(?:税込|消費税込)", _lines_of(desc)) \
+                and amts[0] in {_yen(x) for x in re.findall(r"([\d,０-９，]+)\s*円\s*[（(]\s*(?:税込|消費税込)", _lines_of(desc))}:
+            lines.append(l)  # "記事単価 2,500円" footer repeating the body's "2,500円（税込）" (2026-12-19 17:00): same reward
+            continue
         if amts and MONTHLY_FEE_RE.search(l):  # "・月額：10,000円～": the fee of a monthly contract (one month = this job)
             monthly.append(amts[0])
             lines.append(l)
