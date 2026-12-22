@@ -144,6 +144,14 @@ def main():
     # "初回のお仕事が問題なく完了した場合、10本（4,000円）": the amount after the first job, never this job's reward
     r = SF.rewards("◆ 契約金額（報酬）\n2,000円\n※初回のお仕事が問題なく完了した場合、10本（4,000円）など本数を増やして継続的にご依頼\n")
     assert r["initial_reward"] is None and r["applicable_reward"] != 4000, r
+    # one job of several pieces: the line states the unit price and what one job pays (2026-12-23)
+    r = SF.rewards("【報酬】\n・1枚 1,000円(1依頼5〜7枚で5,000〜7,000円)\n・継続・単価アップの可能性あり\n")
+    assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 5000, r
+    r = SF.rewards("【報酬】\n・1枚 1,000円\n")
+    assert r["applicable_reward"] == 1000, r
+    import application as AP
+    assert AP._evidence_amounts("・1枚 1,000円(1依頼5〜7枚で5,000〜7,000円)") == {1000, 5000, 7000}
+    assert AP._evidence_amounts("1本：1500円（税込）") == {1500}
     r = SF.rewards("◆ 契約金額（報酬）\n固定報酬制：\n2,000円\n（税抜・システム利用料込）\n・内訳：ショート動画5本分の文字起こし（1本あたり400円相当）\n"
                    "※ご応募の際は、契約金額欄に「\n2,000円\n」とご入力ください。\n※初回のお仕事が問題なく完了した場合、10本（4,000円）など本数を増やして継続的にご依頼\n")
     assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 2000 and "4,000円" in r["reward_source_excerpt"], r

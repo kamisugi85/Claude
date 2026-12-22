@@ -411,6 +411,11 @@ def _amounts(texts):
     return sorted({_yen(x) for t in texts or [] for x in re.findall(r"([\d,]{2,})\s*円", t) if _yen(x) > 0})
 
 
+def _evidence_amounts(ev):
+    """Yen amounts written in the quoted evidence, incl. the lower end of a range ("5,000〜7,000円")."""
+    return {_yen(x) for x in re.findall(r"([\d,]+)\s*(?=円|[〜～~]\s*[\d,]+\s*円)", ev) if x.strip(",")}
+
+
 def _known_reward(job):
     """Tax-included reward already established for the job (draft evidence first, else Claude's evaluation)."""
     return (job.get("application") or {}).get("actual_reward") or job.get("gross")
@@ -569,7 +574,7 @@ def _validate(d, job, src, profile):
         errs.append("reward_evidenceが原文に無い")
     else:
         # actual_reward is tax-included; bodies often state the pre-tax amount
-        amounts = {_yen(x) for x in re.findall(r"([\d,]+)\s*円", ev)}
+        amounts = _evidence_amounts(ev)
         if not {d["actual_reward"], round(d["actual_reward"] / 1.1)} & amounts:
             errs.append("actual_rewardがreward_evidence内の金額（税込/税抜）と一致しない")
     qs, ans = d.get("application_questions", []), d.get("application_answers", [])
