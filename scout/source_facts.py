@@ -136,6 +136,7 @@ def _volume_tier_rate(lines):
 
 # "1枚 1,000円(1依頼5〜7枚で5,000〜7,000円)": the unit price and, in the same line, what one job pays
 PER_JOB_RE = re.compile(r"[1１]\s*依頼[^（）()\n円]{0,15}?で\s*([\d,０-９，]+)\s*(?:円)?\s*(?:[〜～~]\s*[\d,０-９，]+)?\s*円")
+CEILING_RE = re.compile(r"(?:報酬|金額)の?上限|上限(?:額)?は")
 TOTAL_LINE_RE = re.compile(r"^[・\-\s]*合計(?:報酬|金額)[\s:：]*[\d,０-９，]+\s*円", re.M)
 
 
@@ -200,6 +201,9 @@ def rewards(desc, complete=True, fetched=True):
         if amts and AFTER_INITIAL_RE.search(l):  # "初回のお仕事が完了した場合、10本（4,000円）": later work, not this job
             later.append(amts[0])
             later_lines.append(l)
+            continue
+        if amts and CEILING_RE.search(l) and (init or ongo or base):
+            lines.append(l)  # "内容に応じて増額…上限は合計10,000円": the cap on extras to the reward stated above, not another reward
             continue
         per_job = PER_JOB_RE.search(l)
         if amts and per_job:  # this application is one job: its (smallest) total, not the price of one piece

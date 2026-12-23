@@ -149,6 +149,11 @@ def main():
     assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 5000, r
     r = SF.rewards("【報酬】\n・1枚 1,000円\n")
     assert r["applicable_reward"] == 1000, r
+    # a base reward plus optional extras up to a cap: the base is this job's reward, the cap is not a second one (2026-12-24)
+    r = SF.rewards("■ 報酬について\n基本のご回答で5,000円（税込）をお支払いします。\n追加資料は内容に応じて増額します。報酬の上限は合計10,000円（税込）です。\n")
+    assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 5000 and "10,000円" in r["reward_source_excerpt"], r
+    r = SF.rewards("■ 報酬について\n報酬の上限は10,000円（税込）です。\n")
+    assert r["applicable_reward"] == 10000 or r["reward_status"] != "CONFIRMED", r
     import application as AP
     assert AP._evidence_amounts("・1枚 1,000円(1依頼5〜7枚で5,000〜7,000円)") == {1000, 5000, 7000}
     assert AP._evidence_amounts("1本：1500円（税込）") == {1500}
