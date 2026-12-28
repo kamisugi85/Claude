@@ -137,6 +137,7 @@ def _volume_tier_rate(lines):
 # "1枚 1,000円(1依頼5〜7枚で5,000〜7,000円)": the unit price and, in the same line, what one job pays
 PER_JOB_RE = re.compile(r"[1１]\s*依頼[^（）()\n円]{0,15}?で\s*([\d,０-９，]+)\s*(?:円)?\s*(?:[〜～~]\s*[\d,０-９，]+)?\s*円")
 CEILING_RE = re.compile(r"(?:報酬|金額)の?上限|上限(?:額)?は")
+INITIAL_TOTAL_RE = re.compile(r"^[・\-\s]*初回(?:の)?契約金額[\s:：]*[\d,０-９，]+\s*円", re.M)
 TOTAL_LINE_RE = re.compile(r"^[・\-\s]*合計(?:報酬|金額)[\s:：]*[\d,０-９，]+\s*円", re.M)
 
 
@@ -194,6 +195,9 @@ def rewards(desc, complete=True, fetched=True):
             continue
         if amts and re.match(r"[・\-\s]*[1１]件(?:あたり|当たり)", l) and TOTAL_LINE_RE.search(_lines_of(desc)):
             lines.append(l)  # "・1件あたり：20円（税抜）" next to "・合計報酬：1,000円（税抜）": the unit of the stated total
+            continue
+        if amts and re.match(r"[・\-\s]*初回単価", l) and INITIAL_TOTAL_RE.search(_lines_of(desc)):
+            lines.append(l)  # "・初回単価：1件20円" next to "・初回契約金額：1,000円（税抜）": the unit of the stated first total
             continue
         if amts and re.search(r"内訳", l) and re.search(r"相当|あたり|当たり", l):
             lines.append(l)  # "・内訳：5本分（1本あたり400円相当）": the total stated elsewhere, broken down (not another reward)

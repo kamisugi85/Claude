@@ -144,6 +144,11 @@ def main():
     # "初回のお仕事が問題なく完了した場合、10本（4,000円）": the amount after the first job, never this job's reward
     r = SF.rewards("◆ 契約金額（報酬）\n2,000円\n※初回のお仕事が問題なく完了した場合、10本（4,000円）など本数を増やして継続的にご依頼\n")
     assert r["initial_reward"] is None and r["applicable_reward"] != 4000, r
+    # the first job's total beside its unit price: one reward, not two (2026-12-28 17:00)
+    r = SF.rewards("【報酬】\n・1件あたり：20円〜50円\n・初回テスト：50件\n・初回単価：1件20円\n・初回契約金額：1,000円（税抜）\n")
+    assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 1100 and r["ongoing_reward"] == 20, r
+    r = SF.rewards("【報酬】\n・初回単価：1件20円\n")
+    assert r["applicable_reward"] == 20, r
     # one job of several pieces: the line states the unit price and what one job pays (2026-12-23)
     r = SF.rewards("【報酬】\n・1枚 1,000円(1依頼5〜7枚で5,000〜7,000円)\n・継続・単価アップの可能性あり\n")
     assert r["reward_status"] == "CONFIRMED" and r["applicable_reward"] == 5000, r
