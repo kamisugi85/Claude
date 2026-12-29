@@ -185,6 +185,13 @@ def main():
     # the page's "記事単価 2,500円" footer repeating the body's "2,500円（税込）" is the same reward (2026-12-19 17:00)
     r = SF.rewards("■報酬\n1記事1,500文字／2,500円（税込）\n※税抜金額を入力する画面の場合は「2,273円」をご入力ください。\n記事単価\n      2,500円")
     assert (r["reward_status"], r["applicable_reward"]) == ("CONFIRMED", 2500), r
+    # ... and so is a footer repeating an amount without a tax label (2026-12-29 17:00); a 税抜 body amount still converts
+    r = SF.rewards("【報酬】\n1記事：1,700円～\n※継続後の報酬は記事内容・文字数によって異なります。\n記事単価\n      1,700円")
+    assert (r["reward_status"], r["applicable_reward"]) == ("CONFIRMED", 1700), r
+    r = SF.rewards("【報酬】\n1記事：200円（税抜）\n記事単価\n      200円")
+    assert (r["reward_status"], r["applicable_reward"]) == ("CONFIRMED", 220), r
+    r = SF.rewards("【報酬】\n1記事：1,700円～\n記事単価\n      2,000円")
+    assert r["reward_status"] == "AMBIGUOUS", r
     print("reward re-check: header bracket vs source-backed 15,000円 -> note; quote unit rate 1円/件 -> QUOTE_REQUIRED, "
           "quoted at the posting's rate (Astra decides, the user is not asked)")
 
