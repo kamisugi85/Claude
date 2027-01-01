@@ -192,6 +192,9 @@ def main():
     assert (r["reward_status"], r["applicable_reward"]) == ("CONFIRMED", 220), r
     r = SF.rewards("【報酬】\n1記事：1,700円～\n記事単価\n      2,000円")
     assert r["reward_status"] == "AMBIGUOUS", r
+    # "〈はじめに依頼する内容〉" heads the trial: its 500円 is this job's reward, not the 3,000円 of 〈継続時の詳細〉 (2027-01-02)
+    r = SF.rewards("〈はじめに依頼する内容〉\n文字数：500文字程度\n報酬：500円（\n契約金は税抜455円と入力し\n。）\n〈継続時の詳細〉\n報酬：3,000円～／1記事")
+    assert (r["reward_status"], r["applicable_reward"], r["initial_reward"], r["ongoing_reward"]) == ("CONFIRMED", 500, 500, 3000), r
     print("reward re-check: header bracket vs source-backed 15,000円 -> note; quote unit rate 1円/件 -> QUOTE_REQUIRED, "
           "quoted at the posting's rate (Astra decides, the user is not asked)")
 

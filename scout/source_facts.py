@@ -95,7 +95,7 @@ def questions(desc, complete=True, fetched=True):
 
 
 # ---- reward structure: this application vs. later work -----------------------------------------------
-INITIAL_RE = re.compile(r"テスト|トライアル|初回|お試し|試用|応募時は|最初の|最初は|1本目|１本目|研修")
+INITIAL_RE = re.compile(r"テスト|トライアル|初回|お試し|試用|応募時は|最初の|最初は|はじめにご?依頼|1本目|１本目|研修")
 # "初回の…が完了した場合／完了後": an amount for the work after the first job (a continuation), not the first job's
 AFTER_INITIAL_RE = re.compile(r"初回[^。]{0,20}(?:完了|終了|納品)[^。]{0,6}(?:場合|後|次第|されましたら)")
 ONGOING_RE = re.compile(r"本契約|本採用|本番|継続|2回目以降|２回目以降|2本目以降|以降|通常|レギュラー|採用後")
